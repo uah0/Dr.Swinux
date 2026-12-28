@@ -3,8 +3,8 @@
   "source": {
     "name": "microsoft/winget-pkgs",
     "repository": "https://github.com/microsoft/winget-pkgs",
-    "generatedAt": "2026-12-21T11:57:17.2357600Z",
-    "commit": "7c402d622e03f4625bfd15e036a09f8f91510937",
+    "generatedAt": "2026-12-28T13:16:50.6340957Z",
+    "commit": "08808447b4551697314753ce2e6fbb0fcdc0ee4b",
     "policy": "automatic-msi-wix-productcode-v1"
   },
   "packages": [
@@ -146,6 +146,23 @@
           "productCode": "{80DDDFC6-5C2C-4C04-8F9D-4F75E981C741}",
           "displayNamePattern": "",
           "publisherPattern": "",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
+      "id": "abdoufermat5.Herbarium",
+      "version": "0.2.0",
+      "displayName": "abdoufermat5.Herbarium",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/abdoufermat5/herbarium/releases/download/v0.2.0/herbarium_0.2.0_x64_en-US.msi",
+          "sha256": "5739D289BBC3CC2B147559D14036E86D3ED8866C28B78DB14302984732547307",
+          "productCode": "{64E24668-EF26-4583-9FAF-CB9093D431B1}",
+          "displayNamePattern": "^herbarium",
+          "publisherPattern": "^herbarium$",
           "silentArgs": []
         }
       ]
@@ -362,15 +379,15 @@
     },
     {
       "id": "AddLayer.DBine",
-      "version": "1.10.1",
+      "version": "1.11.0",
       "displayName": "AddLayer.DBine",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/addlayer-io/dbine/releases/download/v1.10.1/DBine_1.10.1_x64_en-US.msi",
-          "sha256": "916308FE5AD610DD4C3EB60E76197C7484EB41121921A9DDD1CAAD8D7DD30AB4",
-          "productCode": "{6E324521-2C5D-4257-8BF6-128C5D1BE4D1}",
+          "url": "https://github.com/addlayer-io/dbine/releases/download/v1.11.0/DBine_1.11.0_x64_en-US.msi",
+          "sha256": "DC93C2D41F9E155898573BEAF6443AF9E10C7C19DE875F685212F8C050BA3373",
+          "productCode": "{A51E8742-F2F5-4747-90AD-A02C320F1A6E}",
           "displayNamePattern": "",
           "publisherPattern": "^addlayer$",
           "silentArgs": []
@@ -758,15 +775,15 @@
     },
     {
       "id": "Aircall.AircallWorkspace",
-      "version": "1.19.22",
+      "version": "1.19.23",
       "displayName": "Aircall.AircallWorkspace",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://download-electron.aircall.io/aircall-workspace/Aircall-Workspace-1.19.22-x64.msi",
-          "sha256": "DC10275FE7740056D16EA20C137A3E5599DB50A7077C1E3F87479C79EA8F342D",
-          "productCode": "{77F3D836-7623-4612-B6DA-588793139959}",
+          "url": "https://download-electron.aircall.io/aircall-workspace/Aircall-Workspace-1.19.23-x64.msi",
+          "sha256": "5801D7F121E5B09F9B68FAED295221F55DA4FB07338EF728AA3656CE53305AF6",
+          "productCode": "{E4318EC1-1FB8-4730-9BB6-D18CE7A8D3B3}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -809,15 +826,15 @@
     },
     {
       "id": "ALE.Rainbow",
-      "version": "2.174.1.0",
+      "version": "2.179.8.0",
       "displayName": "ALE.Rainbow",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "msi",
-          "url": "https://openrainbow.com/downloads/Rainbow_Installer_Machine_Offline_v2.174.1.0.msi",
-          "sha256": "7947AF5D478CFBA6CBB1013272241091F7ABCD72C2FD3366F198FED537B642A9",
-          "productCode": "{C611A400-D667-410B-842D-EF1CCCB1EF4B}",
+          "url": "https://openrainbow.com/downloads/Rainbow_Installer_Machine_Offline_v2.179.8.0.msi",
+          "sha256": "3AB2414441593D3CE19F637DFEE45BE40B9CBA99DC841F5C217F74C1F125FE50",
+          "productCode": "{4C8DC913-C0FF-4C4F-9DFB-754532BE65A9}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -825,9 +842,9 @@
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://openrainbow.com/downloads/Rainbow_Installer_Machine_Offline_v2.174.1.0-x64.msi",
-          "sha256": "1B5CD17BD3835586BC9F1916742F2613235669A67D41197507EB6AD1C46A95D9",
-          "productCode": "{CDD63B79-C991-4863-9FC9-30A24696C87B}",
+          "url": "https://openrainbow.com/downloads/Rainbow_Installer_Machine_Offline_v2.179.8.0-x64.msi",
+          "sha256": "75B4824D2FAAA1BDEBE6AEC634437AF29D27F678D51F5416F93D8CEB37789BB3",
+          "productCode": "{23CBDE1C-C613-4FAC-86EB-D12E4CFF0F25}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -836,15 +853,15 @@
     },
     {
       "id": "alexandrosnt.Reach",
-      "version": "0.8.7",
+      "version": "0.9.6",
       "displayName": "alexandrosnt.Reach",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/alexandrosnt/Reach/releases/download/v0.8.7/Reach_0.8.7_x64_en-US.msi",
-          "sha256": "0219F2CEAA07B987951F49A2D58CF60B96DF3C1B18FFE21A1E85517F74B176DC",
-          "productCode": "{1D98013F-896C-480C-9C44-B738FC3DD2FD}",
+          "url": "https://github.com/alexandrosnt/Reach/releases/download/v0.9.6/Reach_0.9.6_x64_en-US.msi",
+          "sha256": "5D8F196B82CC0AE3569FA49A9B7E3158247C362D6151F1374B89AF31C6D060AF",
+          "productCode": "{0B3C3E27-6FF1-4A74-9AC4-52C85273AB7C}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -853,15 +870,15 @@
     },
     {
       "id": "alexx2000.DoubleCommander",
-      "version": "1.2.12",
+      "version": "1.2.13",
       "displayName": "alexx2000.DoubleCommander",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "wix",
-          "url": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.i386-win32.msi",
-          "sha256": "A08BC304A82DEBBCE9EF283DD9FCFF29132AA0DA1159C2D431B3B07A0A1F23FF",
-          "productCode": "{D55BE65A-DACB-470A-90B7-07D8600DEB2F}",
+          "url": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.13/doublecmd-1.2.13.i386-win32.msi",
+          "sha256": "0DCB261D0D96288625522874AD9C478CCF963FD2EED45A7CFA09EA4BEEBF6BA0",
+          "productCode": "{D3737F30-F929-4DF9-BEDD-75D0DAFD2161}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -869,9 +886,9 @@
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.x86_64-win64.msi",
-          "sha256": "10821FAC37C7F816DEE555286D358FE5AEE37E90A91339B067CD9693C947E2BE",
-          "productCode": "{0A534F6D-41DF-4E93-BC0B-ED1A00C7AD62}",
+          "url": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.13/doublecmd-1.2.13.x86_64-win64.msi",
+          "sha256": "A2DB6303721874B2189CFD4690F9209AD0696CADE57B19E49520DED879DB9BE2",
+          "productCode": "{840EB7A9-E555-44B9-89BA-7780586AB68F}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -1002,15 +1019,15 @@
     },
     {
       "id": "Amazon.AWSCLI",
-      "version": "2.44.5",
+      "version": "2.44.8",
       "displayName": "Amazon.AWSCLI",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://awscli.amazonaws.com/AWSCLIV2-2.44.5.msi",
-          "sha256": "3356561D3FACB30AE64CFC1A4765C3AAE331AD7B8DC778EFC1888917A8B6B9BF",
-          "productCode": "{4C4EE00B-F293-47A0-B493-C48197883A03}",
+          "url": "https://awscli.amazonaws.com/AWSCLIV2-2.44.8.msi",
+          "sha256": "AE095B9A9E465FC890E0B5B4AA877A7C420E329058008065B66F6B2D897F765C",
+          "productCode": "{C1BB92E2-8402-4495-8DB5-4DFA5039B1E7}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -1018,9 +1035,9 @@
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://awscli.amazonaws.com/AWSCLIV2-User-2.44.5.msi",
-          "sha256": "7E1770559749564C529052F2B5750DFAF16349B872C4E8A9AA7F7F99E726123E",
-          "productCode": "{C2319E96-FFE5-4764-9924-94A6F4D45036}",
+          "url": "https://awscli.amazonaws.com/AWSCLIV2-User-2.44.8.msi",
+          "sha256": "072B02A5E29256BF1292C75316A5D323015D8234F274294D4A40FB7C8D2777DA",
+          "productCode": "{7B0BDDCE-9B16-4BC1-AAC8-4C088F44EC88}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -1389,23 +1406,6 @@
       ]
     },
     {
-      "id": "AmericanRadioRelayLeague.TrustedQSL",
-      "version": "2.8.7",
-      "displayName": "AmericanRadioRelayLeague.TrustedQSL",
-      "installers": [
-        {
-          "architecture": "x86",
-          "installerType": "wix",
-          "url": "https://www.arrl.org/files/file/LoTW%20Instructions/tqsl-2.8.7.msi",
-          "sha256": "5FB6C2AC835A9ADCFE018172A57384C18CF6C47A8B6C16240017D76C05868257",
-          "productCode": "{3D24BF62-DBC5-4151-A6F2-DC80ADF7C786}",
-          "displayNamePattern": "",
-          "publisherPattern": "",
-          "silentArgs": []
-        }
-      ]
-    },
-    {
       "id": "Amluto.Steps",
       "version": "1.0.2",
       "displayName": "Amluto.Steps",
@@ -1424,15 +1424,15 @@
     },
     {
       "id": "AmN.yasb",
-      "version": "2.0.9",
+      "version": "2.1.0",
       "displayName": "AmN.yasb",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://github.com/amnweb/yasb/releases/download/v2.0.9/yasb-2.0.9-x64.msi",
-          "sha256": "910B1162968912328FB1BB7DD2F052F0BCF27B6C24C669EF229B91B000CC85CD",
-          "productCode": "{6F98FCA7-7FCE-4A85-947E-578B19A899B6}",
+          "url": "https://github.com/amnweb/yasb/releases/download/v2.1.0/yasb-2.1.0-x64.msi",
+          "sha256": "4A0B8550A1E2C431D5FCDB6328DFB816EA75BBAF7C925415E1842ED9C998DDF2",
+          "productCode": "{A8F4C32D-3952-45B2-8FA0-C112C1B9AC72}",
           "displayNamePattern": "^YASB\\ Reborn",
           "publisherPattern": "",
           "silentArgs": []
@@ -1440,9 +1440,9 @@
         {
           "architecture": "arm64",
           "installerType": "msi",
-          "url": "https://github.com/amnweb/yasb/releases/download/v2.0.9/yasb-2.0.9-aarch64.msi",
-          "sha256": "649ACA03D1EA115BF96CE402266AC920806B14E2BBA21FC9458E29C5203384A4",
-          "productCode": "{EE45432B-F9AF-4EA5-929B-69F0C97BB981}",
+          "url": "https://github.com/amnweb/yasb/releases/download/v2.1.0/yasb-2.1.0-aarch64.msi",
+          "sha256": "0EF65B0710D7B72AAB3AD099D6FC60670AA1F02C542405CFCBE07447C8D377CD",
+          "productCode": "{AB426BE1-7966-4783-849D-AF6D2808A0E5}",
           "displayNamePattern": "^YASB\\ Reborn",
           "publisherPattern": "",
           "silentArgs": []
@@ -1488,15 +1488,15 @@
     },
     {
       "id": "amsdias.Keet",
-      "version": "2.4.0",
+      "version": "2.5.0",
       "displayName": "amsdias.Keet",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://github.com/amsdias/Keet/releases/download/v2.4.0/keet-v2.4.0-windows-x86_64.msi",
-          "sha256": "58B253B1EB19697A870A3A5FAA0E418F7540D0BCE17A2487460EF0B4A0BD980F",
-          "productCode": "{E7265C81-30C3-47C4-90A6-1C7DCEB6F81B}",
+          "url": "https://github.com/amsdias/Keet/releases/download/v2.5.0/keet-v2.5.0-windows-x86_64.msi",
+          "sha256": "34F2BFBD0918546365A822E25C07837F4BA91B35D069CB852E62306F3B069E52",
+          "productCode": "{61710117-D88E-467C-8825-14B9A6FBF6B3}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -1939,15 +1939,15 @@
     },
     {
       "id": "AriesOxO.piz",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "displayName": "AriesOxO.piz",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/AriesOxO/piz/releases/download/v0.3.4/piz-x86_64-pc-windows-msvc.msi",
-          "sha256": "C6962B3DDFE5FA1C78771E116F30E790DDD9D98D633CBD4970AAB102D15979D6",
-          "productCode": "{2CCB6CCD-E566-45AB-8933-0958F1310A51}",
+          "url": "https://github.com/AriesOxO/piz/releases/download/v0.3.5/piz-x86_64-pc-windows-msvc.msi",
+          "sha256": "A46A0C3865E002F414D0332D3CCA9CF1FD33BAC0DEBDD9204ECCC8BE44DE5AF6",
+          "productCode": "{D91DC50E-CEC2-4F3A-9AB9-B9A79F85F521}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -2071,15 +2071,15 @@
     },
     {
       "id": "ArtCraft.CraftLauncher",
-      "version": "0.21.0",
+      "version": "0.21.3",
       "displayName": "ArtCraft.CraftLauncher",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-x64.msi",
-          "sha256": "395B5BCE6456B4457A628D9C290022D51C414DABE1132CC037EA96D94DFC6161",
-          "productCode": "{44651775-1A24-402D-8FEB-69ABDFC598A0}",
+          "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.3/artcraft-launcher-0.21.3-windows-x64.msi",
+          "sha256": "ACAC44BFCAC1BD668CE1951666647FD84309200DB480E382E20004B49D9D3D9B",
+          "productCode": "{77E8719D-B207-41DC-AE63-E775A660700A}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -2087,9 +2087,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-arm64.msi",
-          "sha256": "8CE35F6BABFB008E07E44504C7C1655733E4270840397F7AAB567D8C72C9AF6D",
-          "productCode": "{3ABE255E-024B-4D4C-8CC8-FB7FCC8DEB47}",
+          "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.3/artcraft-launcher-0.21.3-windows-arm64.msi",
+          "sha256": "AB4EF8E7E7447930885A0F1EB1769D2A79D9E6F880B99C0DC4076A8EDFE810EF",
+          "productCode": "{FEC6E709-DC1E-4898-9A91-6F40B62494AF}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -2233,15 +2233,25 @@
     },
     {
       "id": "ArtCraft.LightCraft",
-      "version": "0.23.0",
+      "version": "0.24.0",
       "displayName": "ArtCraft.LightCraft",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-x64.msi",
-          "sha256": "267CC12D5D7F6249BD26D47D7A6425D8B1B2D09FD5A152C11D8B06AAC686E0DA",
-          "productCode": "{7A1D729A-E4B1-4EF7-9FFF-3C6EFF2DB7C4}",
+          "url": "https://github.com/storytold/lightcraft/releases/download/v0.24.0/lightcraft-0.24.0-windows-x64.msi",
+          "sha256": "CD9AC4BE1F4E5592D82CAA10F980EA9BE9436B5E3AEAECDAA53E53C68A079AFB",
+          "productCode": "{64F88056-AA7A-488E-B0F9-A31733228203}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        },
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/storytold/lightcraft/releases/download/v0.24.0/lightcraft-0.24.0-windows-x64.msi",
+          "sha256": "CD9AC4BE1F4E5592D82CAA10F980EA9BE9436B5E3AEAECDAA53E53C68A079AFB",
+          "productCode": "{64F88056-AA7A-488E-B0F9-A31733228203}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -2249,9 +2259,19 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-arm64.msi",
-          "sha256": "F6BA3B50CE90DF092A0A3BF958AFF859F1A1B4438B0FED88EDB3A3C137ED6C98",
-          "productCode": "{56CD6AF5-3550-4B2A-BE8A-5EE57AEACABB}",
+          "url": "https://github.com/storytold/lightcraft/releases/download/v0.24.0/lightcraft-0.24.0-windows-arm64.msi",
+          "sha256": "040A31168575AC8EAB4C3CAB481234CDE685693D56C79726B63FB2BF476E8981",
+          "productCode": "{25CE6D0D-598B-4EE9-B425-CD32E2F6A077}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        },
+        {
+          "architecture": "arm64",
+          "installerType": "wix",
+          "url": "https://github.com/storytold/lightcraft/releases/download/v0.24.0/lightcraft-0.24.0-windows-arm64.msi",
+          "sha256": "040A31168575AC8EAB4C3CAB481234CDE685693D56C79726B63FB2BF476E8981",
+          "productCode": "{25CE6D0D-598B-4EE9-B425-CD32E2F6A077}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -2415,15 +2435,25 @@
     },
     {
       "id": "ArtCraft.VectorCraft",
-      "version": "0.26.0",
+      "version": "0.27.0",
       "displayName": "ArtCraft.VectorCraft",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-windows-x64.msi",
-          "sha256": "DCCAD1C102D39EF39214BFB2064B92C4888C574A2C7CBD42023F0A43421DD55E",
-          "productCode": "{79CD3697-6D39-4EA5-8A33-EDC8193B9250}",
+          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-windows-x64.msi",
+          "sha256": "F95AE3787170AEFFCDF2ECD8A204B68719FB14CB7E20461AC8EB8B988F6C2BC2",
+          "productCode": "{4D75DB6A-E6EF-4681-9005-94F1856E3B48}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        },
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-windows-x64.msi",
+          "sha256": "F95AE3787170AEFFCDF2ECD8A204B68719FB14CB7E20461AC8EB8B988F6C2BC2",
+          "productCode": "{4D75DB6A-E6EF-4681-9005-94F1856E3B48}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -2431,9 +2461,19 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-windows-arm64.msi",
-          "sha256": "8472CFAE78BF0B62CF59C4700C067E8E325419D9DAD73C9E17BF055004A190DC",
-          "productCode": "{44C8BFC1-116E-4FEC-94F1-A90C88404BFF}",
+          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-windows-arm64.msi",
+          "sha256": "ED77AA7C79082CAB8E00C09368324EB2CB1B5D9F30C8903DE0EB618CCBA77646",
+          "productCode": "{114B222C-B9CE-4171-A33C-DF06BCCD346E}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        },
+        {
+          "architecture": "arm64",
+          "installerType": "wix",
+          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-windows-arm64.msi",
+          "sha256": "ED77AA7C79082CAB8E00C09368324EB2CB1B5D9F30C8903DE0EB618CCBA77646",
+          "productCode": "{114B222C-B9CE-4171-A33C-DF06BCCD346E}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -2645,15 +2685,15 @@
     },
     {
       "id": "Atuinsh.Atuin",
-      "version": "18.28.0",
+      "version": "18.29.0",
       "displayName": "Atuinsh.Atuin",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-pc-windows-msvc.msi",
-          "sha256": "E7FAD4A938FCE9E3E996D46AAAEF811707ED8E6623ED5C480FCEF83F21402689",
-          "productCode": "{0B41FF52-32CF-467C-A056-9967A4E5C8DD}",
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-pc-windows-msvc.msi",
+          "sha256": "88BB7DFD736AADCE7BE1B91B8B8783D1A161E043668C12B4B2ECF7CD535C63B9",
+          "productCode": "{8D1DACFA-ABCB-4227-B646-2D8AD4557551}",
           "displayNamePattern": "",
           "publisherPattern": "^Atuin,\\ Inc\\.$",
           "silentArgs": []
@@ -2661,9 +2701,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-pc-windows-msvc.msi",
-          "sha256": "B7FDB14DC4687B44116D5F092D859FBAD71E7AAE3BF3CC266E9C0C8471B05803",
-          "productCode": "{969D2C3E-109E-44C8-BE58-9C39744CDE5D}",
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-pc-windows-msvc.msi",
+          "sha256": "62BA554C5B5888BA8A57BDC3932348D98F03E7F5EBE14FA2177AF717E027452A",
+          "productCode": "{ED0D57C6-7BFD-4E9C-A50D-5926A02E9B97}",
           "displayNamePattern": "",
           "publisherPattern": "^Atuin,\\ Inc\\.$",
           "silentArgs": []
@@ -5629,15 +5669,15 @@
     },
     {
       "id": "bherbruck.SolidCraft",
-      "version": "0.67.1",
+      "version": "0.75.0",
       "displayName": "bherbruck.SolidCraft",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "wix",
-          "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.67.1/solidcraft-0.67.1-windows-x86.msi",
-          "sha256": "3C6ED17FDA9E477B2F1F1EEA0F638F2A9401C2232BDE4E6065D2534C5AA70D3F",
-          "productCode": "{37BAAF38-31FA-4DE3-8A38-717932E2912E}",
+          "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.75.0/solidcraft-0.75.0-windows-x86.msi",
+          "sha256": "8B2DD4E727646291F7C8C4EFF22CA190AFDC8BF443170F453E0F9CD9538E15DF",
+          "productCode": "{1372CF05-4E01-4E0C-B61A-F50D1BB5F89B}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -5645,9 +5685,9 @@
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.67.1/solidcraft-0.67.1-windows-x64.msi",
-          "sha256": "9503F3B6F1C5F1656D962694080931882C8BEA7AA8912B033E9D967A7C906F86",
-          "productCode": "{4944ECA3-D671-488F-9201-4259802ED408}",
+          "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.75.0/solidcraft-0.75.0-windows-x64.msi",
+          "sha256": "818DBF2BBC3E336246FAFFC9BF7DEF7CC3136DF0ACE8E062A931DAADC2F4748E",
+          "productCode": "{32A48434-73D3-4B06-AB7F-D54B10AC5BBE}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -5655,9 +5695,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.67.1/solidcraft-0.67.1-windows-arm64.msi",
-          "sha256": "39B91FF95C9A4E243FFB58102CBD382857E7A7C12D8F8F1AAD845472F7742277",
-          "productCode": "{8705C395-2695-437A-9489-B156FA24A01C}",
+          "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.75.0/solidcraft-0.75.0-windows-arm64.msi",
+          "sha256": "D42944B528A5D3141550D47DD06DC5BDE4D736B04489455E6ADB14264B6DFD24",
+          "productCode": "{83EE81FC-A546-4A13-AA18-B7A2E5DDDEA4}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -5991,15 +6031,15 @@
     },
     {
       "id": "BuilderIO.BuilderIO",
-      "version": "0.6.7.0",
+      "version": "0.6.8.0",
       "displayName": "BuilderIO.BuilderIO",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/BuilderIO/native-app-distribution/releases/download/v0.6.7-alpha/Builder.io-0.6.7-x64.msi",
-          "sha256": "38361B851D82562B8D6D8418A572B36E8CF97F20E4F287CAB245B8FB47E3D29F",
-          "productCode": "{8C21D01E-305D-44BE-95F3-CCB9D5057191}",
+          "url": "https://github.com/BuilderIO/native-app-distribution/releases/download/v0.6.8-alpha/Builder.io-0.6.8-x64.msi",
+          "sha256": "0500E00F1C563033B85D87D84B6767ED7BC5DFE17F21ED8419A1DD0A62AD06BE",
+          "productCode": "{6900A0FA-281E-4108-A66A-62F116C8F961}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -6007,9 +6047,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/BuilderIO/native-app-distribution/releases/download/v0.6.7-alpha/Builder.io-0.6.7-arm64.msi",
-          "sha256": "3AB7831DBC2735CBD9DE7589A06515D5FE50F648F9F02CCD1BF44D39AD76389E",
-          "productCode": "{20DB4F1A-7845-405C-A796-EA0E19E4C83F}",
+          "url": "https://github.com/BuilderIO/native-app-distribution/releases/download/v0.6.8-alpha/Builder.io-0.6.8-arm64.msi",
+          "sha256": "6FC5C5264C14A9294B4FDE3CEE6ECF78E79740D213E6C1149D5169D0564E1A54",
+          "productCode": "{9D146858-478F-4DE7-AD74-9673E3D78C54}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -6174,15 +6214,15 @@
     },
     {
       "id": "CaptainVII.Corral",
-      "version": "3.9.0",
+      "version": "3.10.0",
       "displayName": "CaptainVII.Corral",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/Captain-VII/Corral/releases/download/v3.9.0/Corral.msi",
-          "sha256": "34FD8825C875CF41454F922D34BF9EA867ADC76031CDEBE6BA216E86748AEB45",
-          "productCode": "{29BC3EC4-0CE7-4698-BC60-E733287E9B81}",
+          "url": "https://github.com/Captain-VII/Corral/releases/download/v3.10.0/Corral.msi",
+          "sha256": "54038280A4FC8162A5D23E5A456EB5FE8FEECE68E5ADC01D92AC464EF554BB8A",
+          "productCode": "{1EDD16B8-85D8-4DCD-B65F-DFC9F54086B5}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -6190,9 +6230,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/Captain-VII/Corral/releases/download/v3.9.0/Corral-arm64.msi",
-          "sha256": "B13508B4051C2CF56031960FD13E745621E8BD6D945C979CEDFDF8C06DF8729D",
-          "productCode": "{29D48FE3-ACFD-4938-A0C3-EB8F66D89BBD}",
+          "url": "https://github.com/Captain-VII/Corral/releases/download/v3.10.0/Corral-arm64.msi",
+          "sha256": "12593126810A26937AF30FD3C6E5F05DEAB7909DE9B48D4E47B2527DD19B6613",
+          "productCode": "{7EA7EEBD-CAB2-4863-A650-020762BB8D77}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -6421,15 +6461,15 @@
     },
     {
       "id": "chrisdfennell.Pickets",
-      "version": "1.18.2",
+      "version": "1.19.1",
       "displayName": "chrisdfennell.Pickets",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/chrisdfennell/Pickets/releases/download/v1.18.2/Pickets-x64.msi",
-          "sha256": "E8F5CEE2DE7F111D7AE179A594ED3D13DFD2DCD2BD523F22E821121220EA0C0A",
-          "productCode": "{98A832F8-3905-4F14-BF6A-96010CF48D98}",
+          "url": "https://github.com/chrisdfennell/Pickets/releases/download/v1.19.1/Pickets-x64.msi",
+          "sha256": "0A902B37117EB9E091EF5F89A3A77A4276D797580304FE5D7150D5F6EAC1204D",
+          "productCode": "{4A54D7A7-E496-46C9-BE81-6C2429138D62}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -6437,9 +6477,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/chrisdfennell/Pickets/releases/download/v1.18.2/Pickets-arm64.msi",
-          "sha256": "3A3D659C4C7F45A0FAB45DC490BEADA759D7EEC939A3C3C5C796C19C07922EE3",
-          "productCode": "{7D65354A-01BF-4A82-919C-D7ADA6393EF6}",
+          "url": "https://github.com/chrisdfennell/Pickets/releases/download/v1.19.1/Pickets-arm64.msi",
+          "sha256": "602CA38BBF86AA3FA06F134A56ED96BC62AF4858FDA2C220D445519DD9D92668",
+          "productCode": "{C101CD46-30CB-466F-A163-4C330E4C7FCE}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -6485,15 +6525,15 @@
     },
     {
       "id": "Cimos.etchy",
-      "version": "0.1.2",
+      "version": "0.8.0",
       "displayName": "Cimos.etchy",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/Cimos/etchy/releases/download/v0.1.2/etchy-viewer-v0.1.2-windows-x86_64.msi",
-          "sha256": "51E42F94FCA7EFAF4F4D512E7968AC78F4BC0292C1C773E5AED8470FC373B35A",
-          "productCode": "{C6EF91DC-5984-45BA-AE04-74C83B2739A6}",
+          "url": "https://github.com/Cimos/etchy/releases/download/v0.8.0/etchy-viewer-v0.8.0-windows-x86_64.msi",
+          "sha256": "A79ED482FEB5E278516FE4E5A75645860FF6887D3AA9DAEA3B99A6DF64C9359C",
+          "productCode": "{760802F9-46D9-4F26-A755-987CFD070904}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -6644,14 +6684,14 @@
     },
     {
       "id": "ClearanceClarence.SpaceSharp",
-      "version": "3.2.0",
+      "version": "3.3.0",
       "displayName": "ClearanceClarence.SpaceSharp",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "wix",
-          "url": "https://github.com/SpaceSharpApp/SpaceSharp/releases/download/3.2.0/SpaceSharp-win-x86.msi",
-          "sha256": "4FCFDA8C0499DB970E7853D5561B5DB527DD56826F3890D3F4D14E07B501F668",
+          "url": "https://github.com/SpaceSharpApp/SpaceSharp/releases/download/3.3.0/SpaceSharp-win-x86.msi",
+          "sha256": "8A1BC87D6D6910B9BBA86F593CCE396E00ADF8F9BEAFB7C2AC85E69495BA818F",
           "productCode": "MSI:SpaceSharp",
           "displayNamePattern": "",
           "publisherPattern": "",
@@ -6660,8 +6700,8 @@
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/SpaceSharpApp/SpaceSharp/releases/download/3.2.0/SpaceSharp-win-x64.msi",
-          "sha256": "FA78B26D5D96F2FB5B8A57775C16EB95EC82D3E37C2D6FDD7B8C7E7B3D5D56C0",
+          "url": "https://github.com/SpaceSharpApp/SpaceSharp/releases/download/3.3.0/SpaceSharp-win-x64.msi",
+          "sha256": "5FB778C7F310FCA4B16EA67A84B199BD6DCB110BA56ACFC6FE83B68530E2A4BC",
           "productCode": "MSI:SpaceSharp",
           "displayNamePattern": "",
           "publisherPattern": "",
@@ -6671,15 +6711,15 @@
     },
     {
       "id": "Clement.bottom",
-      "version": "0.15.0",
+      "version": "0.16.1",
       "displayName": "Clement.bottom",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/ClementTsang/bottom/releases/download/0.15.0/bottom_x86_64_installer.msi",
-          "sha256": "F2988C4695A10B29E7F507564F308ECFB0221F5B0C87F6431AF54894325CD815",
-          "productCode": "{D843C8EC-8409-48C1-95A2-7B8DE1C3B642}",
+          "url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64_installer.msi",
+          "sha256": "76A549F7388EB1856AE19035523A2F531817BA7415397C3B6911FE0AE624CF01",
+          "productCode": "{9EC906DC-3C62-4E5B-A9C0-FF8A8663594B}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -6687,9 +6727,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/ClementTsang/bottom/releases/download/0.15.0/bottom_aarch64_installer.msi",
-          "sha256": "CDB824CD4EB33890472735F648A27208EF6FFD80C94B763BA7065A9E747227F6",
-          "productCode": "{16B2FE9D-967C-4DA9-BEA9-216A5F2D348A}",
+          "url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64_installer.msi",
+          "sha256": "312E74834BB5DAAB00A3E62A8F96FADEF73DCD2544BEDFD8484CCBC849D66A05",
+          "productCode": "{48BC2F7F-9935-4381-9D95-594314A343EA}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -6915,15 +6955,15 @@
     },
     {
       "id": "codexu.NoteGen",
-      "version": "0.41.0",
+      "version": "0.43.0",
       "displayName": "codexu.NoteGen",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/codexu/note-gen/releases/download/note-gen-v0.41.0/NoteGen_0.41.0_x64_en-US.msi",
-          "sha256": "4D68A8D6DE71228CD645E64D3F09D88E55D55BEB69E40C3193F4356B1FD72024",
-          "productCode": "{34D0EFEE-78C8-42B6-9412-847FA5DDB723}",
+          "url": "https://github.com/codexu/note-gen/releases/download/note-gen-v0.43.0/NoteGen_0.43.0_x64_en-US.msi",
+          "sha256": "0F8253BA726EF180A077A74F129615C1FB5842D1D9D456531D4654C1287B378C",
+          "productCode": "{923B0103-0E6A-4724-A1EA-83F32CB87AA2}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -7078,15 +7118,15 @@
     },
     {
       "id": "CortexKit.MagicContextDashboard",
-      "version": "0.21.7",
+      "version": "0.21.8",
       "displayName": "CortexKit.MagicContextDashboard",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/cortexkit/magic-context/releases/download/dashboard-v0.21.7/magic-context-dashboard-windows-x64.msi",
-          "sha256": "3E627B7F568E9620BE930BC127474A4A69124A7A3746E51F8055681DF7E8C8B3",
-          "productCode": "{B34BB992-32F1-4BB0-A243-24F98401BAE8}",
+          "url": "https://github.com/cortexkit/magic-context/releases/download/dashboard-v0.21.8/magic-context-dashboard-windows-x64.msi",
+          "sha256": "FDA6691D05C40083BFE44EBE99CAE6A90CE3BB755C26E9F6FD12D50438054346",
+          "productCode": "{C26E4AE4-10BD-4A70-AE74-67328C3BC6E1}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -7233,6 +7273,33 @@
       ]
     },
     {
+      "id": "crmne.Spotifast",
+      "version": "0.19.0",
+      "displayName": "crmne.Spotifast",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/crmne/spotifast/releases/download/v0.19.0/spotifast-v0.19.0-x86_64-pc-windows-msvc.msi",
+          "sha256": "D6C888324596AB432CB584A42B4F67B69AA0A34507B8C6DF5A39887B11A875C0",
+          "productCode": "{6A4FC2F4-6F37-48C1-B062-DE04DA936A9B}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        },
+        {
+          "architecture": "arm64",
+          "installerType": "wix",
+          "url": "https://github.com/crmne/spotifast/releases/download/v0.19.0/spotifast-v0.19.0-aarch64-pc-windows-msvc.msi",
+          "sha256": "2A0642C811E625972FB0F9228A59B346127A68771617F7EE85E384440A8DC124",
+          "productCode": "{4577E23F-3394-4CD0-A049-774F4DCAAC49}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
       "id": "CrowdSecurity.CrowdSecWindowsFirewallBouncer",
       "version": "0.0.5",
       "displayName": "CrowdSecurity.CrowdSecWindowsFirewallBouncer",
@@ -7251,15 +7318,15 @@
     },
     {
       "id": "CSitteSoftwaretechnik.Diffoniq",
-      "version": "2.7.0",
+      "version": "2.8.1",
       "displayName": "CSitteSoftwaretechnik.Diffoniq",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://diffoniq.com/files/Diffoniq-2.7.0-x64.msi",
-          "sha256": "36B937C68C318439E7BC53C3DB6D8060B4FA16EA53DB666A65912157ABE183AE",
-          "productCode": "{9154D555-5BFB-48C2-B271-DFC597B20E71}",
+          "url": "https://diffoniq.com/files/Diffoniq-2.8.1-x64.msi",
+          "sha256": "E021DDD8730001BCC4B3FD68B32BBAC11F85B85BAFB422C1FDF87BE79ED37E4C",
+          "productCode": "{D6D5B486-43A8-4FC4-A694-8CCF1C70FE40}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -7268,15 +7335,15 @@
     },
     {
       "id": "cst8t.gitmun",
-      "version": "0.16.2",
+      "version": "0.17.0",
       "displayName": "cst8t.gitmun",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/cst8t/gitmun/releases/download/v0.16.2/Gitmun_0.16.2_x64.msi",
-          "sha256": "70F6BE4E7F6FFE25A1FB49C7630D988760931F1F061B828BE2987FDCD34D5C04",
-          "productCode": "{4D04EAFF-AE45-4D51-8646-D828A7C13398}",
+          "url": "https://github.com/cst8t/gitmun/releases/download/v0.17.0/Gitmun_0.17.0_x64.msi",
+          "sha256": "22D8E1B8C0209EF3F2807E6A943F73E1D03DAA7ECB2A933E36FFAEA415056A2C",
+          "productCode": "{C856902F-24A1-4269-BA0C-C25766CD8F1A}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -7396,9 +7463,9 @@
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/d4vid87/hookecho/releases/download/build-b2ae4a92effd43462c0ccdcfd3e0664b733735be/HookEcho-x86_64.msi",
-          "sha256": "B22C7D2CE722EB9428BE317AC0F85634789E69FC0A89EB18D2B7B7B2874380F1",
-          "productCode": "{E3FF5E40-94E7-427F-A643-34BC61CC23A4}",
+          "url": "https://github.com/d4vid87/hookecho/releases/download/build-0791a3df25013ebf9894ce2855ca61154322fe1b/HookEcho-x86_64.msi",
+          "sha256": "E0149391B576E6D1B73191E575429826E65F59FF9BB37B304043EA2D1D122464",
+          "productCode": "{AD3317D2-77E8-48EB-A55F-5B554D6419BB}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -7407,15 +7474,15 @@
     },
     {
       "id": "d4vid87.stormdesk",
-      "version": "4.13.5",
+      "version": "4.14.2",
       "displayName": "d4vid87.stormdesk",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/d4vid87/stormdesk/releases/download/v4.13.5/StormDesk_4.13.5_x64_en-US.msi",
-          "sha256": "18531CDDB4B4BC62C641CCB8FD01D42AE0AFAD5BE1EB5A34631B2969412ADAEC",
-          "productCode": "{8FDFAB81-1871-4EE5-962D-A56D1B1A92CC}",
+          "url": "https://github.com/d4vid87/stormdesk/releases/download/v4.14.2/StormDesk_4.14.2_x64_en-US.msi",
+          "sha256": "771D969D0CFC6D2EAC136D028ECC080DFAC31B378883B6C883C5047A060BF2CF",
+          "productCode": "{93385CF9-D834-43C9-A50A-BC8E7E94350A}",
           "displayNamePattern": "",
           "publisherPattern": "^github$",
           "silentArgs": []
@@ -7691,15 +7758,15 @@
     },
     {
       "id": "DEEIX-AI.Winc",
-      "version": "0.3.1030",
+      "version": "0.4.0",
       "displayName": "DEEIX-AI.Winc",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.3.1030/Winc-0.3.1030-windows-x64.msi",
-          "sha256": "E2E7A167FB146C201D535CD06276CAD7768F7651973E0995B67BD08C0C324650",
-          "productCode": "{8DAF4998-8D0F-4CC3-8792-9EAA3F213383}",
+          "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.4.0/Winc-0.4.0-windows-x64.msi",
+          "sha256": "665BE84E36A600621D80E5DE015D51F368A9ACBE5946A583C093A1E58730E268",
+          "productCode": "{2401142A-49C0-47F5-BA66-BDA15BA9B45C}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -7985,15 +8052,15 @@
     },
     {
       "id": "DeveloperEva.Conchshell",
-      "version": "2.17.0",
+      "version": "2.17.3",
       "displayName": "DeveloperEva.Conchshell",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://conchshell.app/updates/2.17.0/Conchshell_2.17.0_x64_en-US.msi",
-          "sha256": "99F6297CF62B4D84447CAE039094CA2DE13E4CB99E4ADEF6CFF863A3360249B1",
-          "productCode": "{7590CFCB-072A-4EFD-977A-0497CC9FE09D}",
+          "url": "https://conchshell.app/updates/2.17.3/Conchshell_2.17.3_x64_en-US.msi",
+          "sha256": "BD2CCA82D1FB8BF58820849C2ECBDA3BC8583838A4410073686D16024D550C26",
+          "productCode": "{76CD9AA2-A5E6-4394-A4F9-DC062E5C13DE}",
           "displayNamePattern": "^Conchshell",
           "publisherPattern": "^DeveloperEva$",
           "silentArgs": []
@@ -8036,36 +8103,36 @@
     },
     {
       "id": "Devolutions.MsRdpEx",
-      "version": "2026.10.26.0",
+      "version": "2026.12.19.0",
       "displayName": "Devolutions.MsRdpEx",
       "installers": [
         {
-          "architecture": "x64",
+          "architecture": "x86",
           "installerType": "wix",
-          "url": "https://github.com/Devolutions/MsRdpEx/releases/download/v2026.10.26.0/MsRdpEx-2026.10.26.0-x64.msi",
-          "sha256": "9AC9FB024CFD00012D473951BB1224F2AF4F6DB71FCFD35DF30FB2357CE5F9FE",
-          "productCode": "{C26C6FA8-CD7A-43C3-9F24-6E9D7D999C17}",
-          "displayNamePattern": "",
+          "url": "https://github.com/Devolutions/MsRdpEx/releases/download/v2026.12.19.0/MsRdpEx-2026.12.19.0-x86.msi",
+          "sha256": "2735B49C33EF0081F6D7F9FB7DC78598790011459A507AF09EF7692DD57FA15A",
+          "productCode": "{4DB0CB20-E022-49EC-8F6D-406FC7594321}",
+          "displayNamePattern": "^Devolutions\\ MsRdpEx",
           "publisherPattern": "",
           "silentArgs": []
         },
         {
-          "architecture": "x86",
+          "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/Devolutions/MsRdpEx/releases/download/v2026.10.26.0/MsRdpEx-2026.10.26.0-x86.msi",
-          "sha256": "4DF52A65DC8DA92A652D093BB24C912742E692515D8EAF39BDD428D14E2989DE",
-          "productCode": "{0FF2E355-A990-438C-ACC8-D533EAD21904}",
-          "displayNamePattern": "",
+          "url": "https://github.com/Devolutions/MsRdpEx/releases/download/v2026.12.19.0/MsRdpEx-2026.12.19.0-x64.msi",
+          "sha256": "8440847F9E38652BBBE089CAAA7C6DA01C0A5891DD26C3B60F73A2DC40D81F50",
+          "productCode": "{DEF383F7-943F-4EFC-9EB3-5615262CC38F}",
+          "displayNamePattern": "^Devolutions\\ MsRdpEx",
           "publisherPattern": "",
           "silentArgs": []
         },
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/Devolutions/MsRdpEx/releases/download/v2026.10.26.0/MsRdpEx-2026.10.26.0-arm64.msi",
-          "sha256": "FF4529011D34FFBAC2008802DD6B225D594C60732932322A3F43D7F80C5F8F95",
-          "productCode": "{0B438D3A-0E19-417F-ADCE-2422497FD69B}",
-          "displayNamePattern": "",
+          "url": "https://github.com/Devolutions/MsRdpEx/releases/download/v2026.12.19.0/MsRdpEx-2026.12.19.0-arm64.msi",
+          "sha256": "1F0BA9EA99318FC10A1F319A8D52768580A80C418E080B106D66CEE7F14B8E85",
+          "productCode": "{0D812591-8EC6-4A55-8BF8-7DAF9648B3F9}",
+          "displayNamePattern": "^Devolutions\\ MsRdpEx",
           "publisherPattern": "",
           "silentArgs": []
         }
@@ -8239,25 +8306,25 @@
     },
     {
       "id": "DmitryChapyshev.AspiaClient",
-      "version": "2.7.0",
+      "version": "3.10.3",
       "displayName": "DmitryChapyshev.AspiaClient",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "wix",
-          "url": "https://github.com/dchapyshev/aspia/releases/download/v2.7.0/aspia-client-2.7.0-x86.msi",
-          "sha256": "823A56A7E83C7D95F45DE7A4A26315FFDBDCDF7BF5F010D59C0C44CD95682821",
-          "productCode": "{299E249E-E41A-49C5-A01A-02C3D33BBDBB}",
-          "displayNamePattern": "",
+          "url": "https://github.com/dchapyshev/aspia/releases/download/v3.10.3/aspia-host-3.10.3-x86.msi",
+          "sha256": "D4454E4AB3088B30698045BB30113BAD143EAF5E3159DD32B13C2ED495DE5F65",
+          "productCode": "{FC2BFF69-FF0B-4FD2-9947-5D8BE9866A28}",
+          "displayNamePattern": "^Aspia\\ Host",
           "publisherPattern": "",
           "silentArgs": []
         },
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/dchapyshev/aspia/releases/download/v2.7.0/aspia-client-2.7.0-x86_64.msi",
-          "sha256": "A7EFAAA05E0B4E7F113A8DB09619897B19C09D0625928D8987E9A6C17BD6CCFA",
-          "productCode": "{524870C0-1E3F-48CB-95D5-FD694759BFE6}",
+          "url": "https://github.com/dchapyshev/aspia/releases/download/v3.10.3/aspia-client-3.10.3-x86_64.msi",
+          "sha256": "93A0C311B34D50AFD39ED268A8AEB7318BA09622650DF45B2CF9EAA711619C55",
+          "productCode": "{0FEB61D7-B0AB-482B-B358-57C2625C408F}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -8477,6 +8544,40 @@
           "url": "https://sourceforge.net/projects/keepass/files/KeePass%202.x/2.62/KeePass-2.62.msi/download",
           "sha256": "9130DC16DFDABEBBC1E8B584E4ED8B00C70040929327FBF9B648B3B9E12C27F1",
           "productCode": "{05E24AE4-E917-4FAB-B378-06303B99A61B}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
+      "id": "DonislawDev.BetterWindowsServices",
+      "version": "0.5.0",
+      "displayName": "DonislawDev.BetterWindowsServices",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/donislawdev/BetterWindowsServices/releases/download/v0.5.0/BetterWindowsServices-win-x64.msi",
+          "sha256": "7B391756F88DE01E071CAD597492FE0C1CE879653E9A399779F7A44F94712939",
+          "productCode": "{EF08C3AE-BCFD-4AB3-8B80-7AD303094D6C}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
+      "id": "DonislawDev.NaughtyKeyboard",
+      "version": "0.3.0",
+      "displayName": "DonislawDev.NaughtyKeyboard",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/donislawdev/Naughty-Keyboard/releases/download/v0.3.0/nkb-setup_0.3.0_windows_amd64.msi",
+          "sha256": "C54287CD41FA2FBC4301D050C23874CD090D8C20D5C09AAB5B395A00E8DF5B16",
+          "productCode": "{7A7FC4A0-783B-4D8E-A35E-985EC830232A}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -8813,15 +8914,15 @@
     },
     {
       "id": "Duplicati.Duplicati.Canary",
-      "version": "2.4.2.101",
+      "version": "2.4.2.102",
       "displayName": "Duplicati.Duplicati.Canary",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/duplicati/duplicati/releases/download/v2.4.2.101_canary_2026-12-18/duplicati-2.4.2.101_canary_2026-12-18-win-x64-gui.msi",
-          "sha256": "A6D704D3AA1DB679BA1ACF16A0B95F75288692E17E9D1D120DAAB1D76631893D",
-          "productCode": "{BE960336-D1FD-453D-8293-9FAE6CC33FA1}",
+          "url": "https://github.com/duplicati/duplicati/releases/download/v2.4.2.102_canary_2026-12-26/duplicati-2.4.2.102_canary_2026-12-26-win-x64-gui.msi",
+          "sha256": "12461BAD0F99E3C24B4BC7BA030DEEF2ECE1D3AB1D56A7C934317539D047573C",
+          "productCode": "{44D2D7E7-9219-41EF-B899-211C5FDF9F66}",
           "displayNamePattern": "^Duplicati",
           "publisherPattern": "",
           "silentArgs": []
@@ -8829,9 +8930,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/duplicati/duplicati/releases/download/v2.4.2.101_canary_2026-12-18/duplicati-2.4.2.101_canary_2026-12-18-win-arm64-gui.msi",
-          "sha256": "475DE920BE5DEE519A430B85BEF4B4CC7E07E02B2352E0FE8234EBA976E0AAE2",
-          "productCode": "{CAEC5672-89F3-4E2F-B604-C5E4DF2DE604}",
+          "url": "https://github.com/duplicati/duplicati/releases/download/v2.4.2.102_canary_2026-12-26/duplicati-2.4.2.102_canary_2026-12-26-win-arm64-gui.msi",
+          "sha256": "BCF6A7264AC5E9547AFEAA5CBF01D1183BD85E5EFEC218ABFABD06A67005DEF0",
+          "productCode": "{1DE62BA6-EBC9-45E5-B996-C4FE51B71548}",
           "displayNamePattern": "^Duplicati",
           "publisherPattern": "",
           "silentArgs": []
@@ -9731,15 +9832,15 @@
     },
     {
       "id": "emullernl.Abundio",
-      "version": "4.6.1",
+      "version": "4.8.0",
       "displayName": "emullernl.Abundio",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/emullernl/abundio/releases/download/v4.6.1/Abundio_4.6.1_x64_en-US.msi",
-          "sha256": "0B96D2772B0C1AEF186BA2A62626A47BAC44768BC7E5CA030E72471F9E15B15D",
-          "productCode": "{7A1FC1BA-6632-4BBD-A9D0-E29C0A436078}",
+          "url": "https://github.com/emullernl/abundio/releases/download/v4.8.0/Abundio_4.8.0_x64_en-US.msi",
+          "sha256": "A05B87C0D3A3109C7A68BF65D5028FB3A0CD58FBCFBB00A1D23AA4301EA97A5E",
+          "productCode": "{387E392A-EC8A-4FF6-AA28-BA1DA9AEC736}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -9958,15 +10059,15 @@
     },
     {
       "id": "Everbridge.Everbridge360",
-      "version": "26.11.2.21233",
+      "version": "26.11.4.21590",
       "displayName": "Everbridge.Everbridge360",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
           "url": "https://download.everbridge.net/files/windows/Everbridge360.msi",
-          "sha256": "3BF67BF54BF2D26BF4A08997A05D28492D0FEE49B84141BA257BCF45A5A281C0",
-          "productCode": "{18531E66-EEED-4806-93AD-99DCF6D01A90}",
+          "sha256": "768E2B13580DAB3CDB887B2CADD6E5323B42BCA7F7BDFFF91A024BB93354D146",
+          "productCode": "{02944758-2711-48E2-8B1D-7C889731360B}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -10168,27 +10269,27 @@
     },
     {
       "id": "farion1231.CC-Switch",
-      "version": "4.0.52",
+      "version": "4.0.59",
       "displayName": "farion1231.CC-Switch",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Windows.msi",
-          "sha256": "B549DF008DF993C7262001A6F2BFBCBCA876889D7A3A873FE4F95ECB2A8EAA31",
-          "productCode": "{EEA1F252-C519-401B-99A1-39E8EE4DB9C1}",
+          "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-Windows.msi",
+          "sha256": "E02DCBD7BDC820192F054EDBD049EF1FACF28A4549E18EDA3CD0623D4680B193",
+          "productCode": "{2650C02D-BE55-4A01-BB04-D56B2E178192}",
           "displayNamePattern": "",
-          "publisherPattern": "^ccswitch$",
+          "publisherPattern": "^CC\\ Switch$",
           "silentArgs": []
         },
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Windows-arm64.msi",
-          "sha256": "5C01C567DA22845BA70BACB9E9A713A25A12C95C903A75961F2772932843A49F",
-          "productCode": "{A7B74355-D084-4082-8DF4-88FBEEFCE0D8}",
+          "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-Windows-arm64.msi",
+          "sha256": "6CCCD9D550C606A131C43685FF2AF0A1B2600AE0E77E8609780C4C1EAB01439C",
+          "productCode": "{8BCD2694-D26C-45B7-B423-D59FDD0063E6}",
           "displayNamePattern": "",
-          "publisherPattern": "^ccswitch$",
+          "publisherPattern": "^CC\\ Switch$",
           "silentArgs": []
         }
       ]
@@ -10347,15 +10448,15 @@
     },
     {
       "id": "Filamental.Filamental",
-      "version": "0.5.26",
+      "version": "0.5.27",
       "displayName": "Filamental.Filamental",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/Scottnine/filamental/releases/download/v0.5.26/Filamental_0.5.26_x64_en-US.msi",
-          "sha256": "D621F6A989A7C090F77F34E77B583C58A48660D52DD8A65F4C49FD20313C7926",
-          "productCode": "{F2BD8CE5-9AC7-4D6D-9518-8C8B81F592EA}",
+          "url": "https://github.com/Scottnine/filamental/releases/download/v0.5.27/Filamental_0.5.27_x64_en-US.msi",
+          "sha256": "E8B0FD60C257D825B96734F56A28317BCADA199019DE3AF80345718BD3FA8E46",
+          "productCode": "{A70AE130-2A91-46D3-AAFE-BC62711F140A}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -10779,23 +10880,6 @@
       ]
     },
     {
-      "id": "GeneralAction.Emdash",
-      "version": "1.2.20",
-      "displayName": "GeneralAction.Emdash",
-      "installers": [
-        {
-          "architecture": "x64",
-          "installerType": "wix",
-          "url": "https://github.com/generalaction/emdash/releases/download/v1.2.20/emdash-x64.msi",
-          "sha256": "5579956059552B6F6D322C4E1C796803FAC48357F58B1DC2600116B6B21D3B2F",
-          "productCode": "{948653CD-DBA9-4224-9190-C8C05A8A214B}",
-          "displayNamePattern": "",
-          "publisherPattern": "",
-          "silentArgs": []
-        }
-      ]
-    },
-    {
       "id": "Genesys.GenesysCloud",
       "version": "2.58.946.0",
       "displayName": "Genesys.GenesysCloud",
@@ -10956,15 +11040,15 @@
     },
     {
       "id": "gg.ai.ggcode-desktop",
-      "version": "1.3.310",
+      "version": "1.3.311",
       "displayName": "gg.ai.ggcode-desktop",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/topcheer/ggcode/releases/download/v1.3.310/ggcode-desktop_1.3.310_windows_x64.msi",
-          "sha256": "2C8F1CF1AF5B6EA71B66067FB0E9D6475F78081065E3F4F4F88E4FFEE9D50AD8",
-          "productCode": "{548FDC39-0591-4A77-958D-18539CAC24DA}",
+          "url": "https://github.com/topcheer/ggcode/releases/download/v1.3.311/ggcode-desktop_1.3.311_windows_x64.msi",
+          "sha256": "FBADD5D9576B7F2C201AFE058AB78ED98C94D78C2ED7942631CEB3213170C4C1",
+          "productCode": "{ABE66766-6835-4DD8-AA79-F0934DEF697E}",
           "displayNamePattern": "^GGCode\\ Desktop",
           "publisherPattern": "^GG\\ AI\\ Studio$",
           "silentArgs": []
@@ -10972,9 +11056,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/topcheer/ggcode/releases/download/v1.3.310/ggcode-desktop_1.3.310_windows_arm64.msi",
-          "sha256": "B0A200865AA9E14A0366CCD66D584B22A13A8AD5B363946E764F7E93735C7721",
-          "productCode": "{77816712-75E4-4211-AAFF-0A9857D96ACC}",
+          "url": "https://github.com/topcheer/ggcode/releases/download/v1.3.311/ggcode-desktop_1.3.311_windows_arm64.msi",
+          "sha256": "A7DAFE5E3B2D459EDD68194DFD0D99197AD6933C50B39F029FB328748594739F",
+          "productCode": "{4F2ADC60-F987-4163-86C2-C5A711799E71}",
           "displayNamePattern": "^GGCode\\ Desktop",
           "publisherPattern": "^GG\\ AI\\ Studio$",
           "silentArgs": []
@@ -11365,16 +11449,16 @@
     },
     {
       "id": "GoblesWiki.NetWorks",
-      "version": "1.6.2",
+      "version": "1.7.0",
       "displayName": "GoblesWiki.NetWorks",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://getnetworks.app/downloads/versions/1.6.2/NetWorks-Setup.msi",
-          "sha256": "726DD300068B254EA0EBD92C2D71AF8CBFE886D9EBB7D5EA59AE8BAB2D55B9F3",
-          "productCode": "{FB2F9352-0A68-4152-994D-80F5B9B3F961}",
-          "displayNamePattern": "^NetWorks\\ 1\\.6\\.2",
+          "url": "https://getnetworks.app/downloads/versions/1.7.0/NetWorks-Setup.msi",
+          "sha256": "39764165CB2ACA1DF6733FF05B5568CE143FB52CB44186FA88FB632F63CD82D4",
+          "productCode": "{B563B65C-0099-45EF-AE60-E5152FED6D37}",
+          "displayNamePattern": "^NetWorks\\ 1\\.7\\.0",
           "publisherPattern": "^GoblesWiki$",
           "silentArgs": []
         }
@@ -11547,15 +11631,15 @@
     },
     {
       "id": "gopass.gopass",
-      "version": "1.17.5",
+      "version": "1.18.1",
       "displayName": "gopass.gopass",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://github.com/gopasspw/gopass/releases/download/v1.17.5/gopass-x64-windows-1.17.5.msi",
-          "sha256": "A111F035419703CEB72BFB4A7E6DEE6D54D4B172982095BCC68CD1EFE7EB6DD1",
-          "productCode": "{87D863F6-AD8C-4406-96D1-6EDC4845E15A}",
+          "url": "https://github.com/gopasspw/gopass/releases/download/v1.18.1/gopass-x64-windows-1.18.1.msi",
+          "sha256": "9CC034DC34D088B7CB9FD590D50E1E5DA2FDD9DAC382C91A49A640A9BCDC9013",
+          "productCode": "{28E7C794-112F-4337-80BD-F215BC0C57C9}",
           "displayNamePattern": "^gopass",
           "publisherPattern": "^gopass$",
           "silentArgs": []
@@ -11699,15 +11783,15 @@
     },
     {
       "id": "habrmnc.bilet",
-      "version": "1.3.1",
+      "version": "1.5.0",
       "displayName": "habrmnc.bilet",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/Habeeb-Rahman-CA/bilet/releases/download/bilet-v1.3.1/bilet_1.3.1_x64_en-US.msi",
-          "sha256": "B4F1DEA7991BD66459966A0ED2E23DE1C17A2E7970021E7601E9AC5C8DA51F1F",
-          "productCode": "{4B355F55-DFA4-43C3-8B63-C1582483CE38}",
+          "url": "https://github.com/Habeeb-Rahman-CA/bilet/releases/download/bilet-v1.5.0/bilet_1.5.0_x64_en-US.msi",
+          "sha256": "BB3F194A9AF142C3A4E127FB6751CB7B529ED1C80D7F0409CDF3427ED8E1A295",
+          "productCode": "{682A0CEC-097E-4122-87DE-BA88DBA19B90}",
           "displayNamePattern": "",
           "publisherPattern": "^bilet$",
           "silentArgs": []
@@ -11716,15 +11800,15 @@
     },
     {
       "id": "HakanSeven.OpenCADStudio",
-      "version": "26.51.0",
+      "version": "2026.52.0",
       "displayName": "HakanSeven.OpenCADStudio",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.51/OpenCADStudio-v2026.51-windows-x86_64-installer.msi",
-          "sha256": "BCC945475B3FB9B367D172E3B23B1E1BCEC5E292273BA9975692DE6573A3F6EF",
-          "productCode": "{79D4A7A9-5EB0-4733-90DC-F14B8E58B1EA}",
+          "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.52/OpenCADStudio-v2026.52-windows-x86_64-installer.msi",
+          "sha256": "5981502FA81C8D536FD193FFDB7620EA78566A7891361EB2FC2B42D07787E13D",
+          "productCode": "{CB525D17-3B17-4612-95E9-73BC5220D462}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -11732,9 +11816,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.51/OpenCADStudio-v2026.51-windows-arm64-installer.msi",
-          "sha256": "BA71D772B899040F14C8F2610F347A1C9B6638AD2C832C1F21D2F3FA7C2585A0",
-          "productCode": "{251EFE3A-87DD-4023-8783-62B3C327F350}",
+          "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.52/OpenCADStudio-v2026.52-windows-arm64-installer.msi",
+          "sha256": "510D011F6269FA57148D3308ABA06AA582A2E5C896F9202B35C4B360D306A90A",
+          "productCode": "{379109B2-84E4-4B2A-9A01-C8023C43647D}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -11743,15 +11827,15 @@
     },
     {
       "id": "HancockTechnologies.Aikonic",
-      "version": "1.1.52",
+      "version": "1.1.54",
       "displayName": "HancockTechnologies.Aikonic",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://aikonic.app/download/Aikonic_1.1.52_x64_en-US.msi",
-          "sha256": "D894C4257606B417610ADFD605D0CA62CB6C32954EBBE6E4E4074E0647F1C972",
-          "productCode": "{DD4CAC70-F9F0-4889-A88A-DA45D7B4FBBC}",
+          "url": "https://aikonic.app/download/Aikonic_1.1.54_x64_en-US.msi?from=winget",
+          "sha256": "8AEF58418E03EC9DF05B71BAE1822482584D3864BBFA14FDFC0B87AACB159DFD",
+          "productCode": "{14AFC1E3-CA92-4019-9D27-7970694049B1}",
           "displayNamePattern": "^Aikonic",
           "publisherPattern": "^Hancock\\ Technologies$",
           "silentArgs": []
@@ -11848,15 +11932,15 @@
     },
     {
       "id": "Headlamp.Headlamp",
-      "version": "0.46.0",
+      "version": "0.47.0",
       "displayName": "Headlamp.Headlamp",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-win-x64.msi",
-          "sha256": "595E97A2046BD29FABA0C2FFDAB6679E030D6B44E1BBA79F1D24120A989D8667",
-          "productCode": "{E24D28A4-D933-471A-B56E-C58582B138C9}",
+          "url": "https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-win-x64.msi",
+          "sha256": "968FDC4A879E7947A79B69BF2B0A775034CD34E08A143FE56169E3B8F6781AB4",
+          "productCode": "{710D6D93-F550-4DDD-A2E5-DE42EC6EA687}",
           "displayNamePattern": "",
           "publisherPattern": "^Kinvolk$",
           "silentArgs": []
@@ -11865,15 +11949,15 @@
     },
     {
       "id": "hegsie.Gitnado",
-      "version": "1.1.5",
+      "version": "1.3.0",
       "displayName": "hegsie.Gitnado",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/hegsie/gitnado/releases/download/v1.1.5/Gitnado_1.1.5_x64_en-US.msi",
-          "sha256": "930191E7D4F8600B61556BF6D10907897B25D827FB604E90E113F0446C380008",
-          "productCode": "{7F928B25-7962-4BF8-A53A-ABAC57E92527}",
+          "url": "https://github.com/hegsie/gitnado/releases/download/v1.3.0/Gitnado_1.3.0_x64_en-US.msi",
+          "sha256": "BE150EEEAFCC93A2C718ABD58C2B7276BC0A108B1FCAF6BB60A249ADE1D43205",
+          "productCode": "{61288E55-EA8B-4D59-9921-DC049C8692D5}",
           "displayNamePattern": "^Gitnado",
           "publisherPattern": "^Gitnado\\ Contributors$",
           "silentArgs": []
@@ -12048,15 +12132,15 @@
     },
     {
       "id": "houmain.keymapper",
-      "version": "5.8.2",
+      "version": "5.8.3",
       "displayName": "houmain.keymapper",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/houmain/keymapper/releases/download/5.8.2/keymapper-5.8.2-Windows-x86_64.msi",
-          "sha256": "1EAEB0CAB8CC62697C71F922597E7C75873052DA6B26AA30B7AFEA63F20604FD",
-          "productCode": "{7EB331F7-76B0-470D-9129-A2A12516B602}",
+          "url": "https://github.com/houmain/keymapper/releases/download/5.8.3/keymapper-5.8.3-Windows-x86_64.msi",
+          "sha256": "C4EFCE437342536C29B3B988570726B11B7AAF59DD3E9E51D1DCA97DF3B12852",
+          "productCode": "{315E4B71-BC9C-4D0A-979D-A76A6DD14BE1}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -12064,9 +12148,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/houmain/keymapper/releases/download/5.8.2/keymapper-5.8.2-Windows-arm64.msi",
-          "sha256": "BE6ACADC5CA5C4E3F68A4375D7652371A71302B67F65005E09E56AF5B3972135",
-          "productCode": "{AD89B1E1-8DA2-4A89-B3D0-BE3561530C89}",
+          "url": "https://github.com/houmain/keymapper/releases/download/5.8.3/keymapper-5.8.3-Windows-arm64.msi",
+          "sha256": "0C8BBF8D5BD51CB431BC539C77795EA5DA134E6BA88FA15641B85DFA151DE558",
+          "productCode": "{7C0CB685-D12A-4A25-8CC9-098252724179}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -12075,15 +12159,15 @@
     },
     {
       "id": "hrzlgnm.zux",
-      "version": "1.25.2",
+      "version": "1.25.3",
       "displayName": "hrzlgnm.zux",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/hrzlgnm/zux/releases/download/v1.25.2/zux_1.25.2_x64_en-US.msi",
-          "sha256": "665CE00846A46E7BDE61489C99F1B057A815DA0163A71B4BC67C951610535C3C",
-          "productCode": "{BF66A55B-ACE4-47C8-A8C0-991EF92A4254}",
+          "url": "https://github.com/hrzlgnm/zux/releases/download/v1.25.3/zux_1.25.3_x64_en-US.msi",
+          "sha256": "CB03C4DA2B3CC3AE19046327CEE51E2E23C853920E0EC0E06068A43F47CB01E6",
+          "productCode": "{57D2C075-4E04-45B0-A966-0B9E5B07A1EE}",
           "displayNamePattern": "",
           "publisherPattern": "^github$",
           "silentArgs": []
@@ -12120,23 +12204,6 @@
           "productCode": "{D4979FA4-08CC-49D9-B7C0-D2EED45556A1}",
           "displayNamePattern": "",
           "publisherPattern": "",
-          "silentArgs": []
-        }
-      ]
-    },
-    {
-      "id": "HybridSolutionsCloud.VaultProspector",
-      "version": "0.2.0-preview.1",
-      "displayName": "HybridSolutionsCloud.VaultProspector",
-      "installers": [
-        {
-          "architecture": "x64",
-          "installerType": "wix",
-          "url": "https://github.com/Hybrid-Solutions-Cloud/vault-prospector-releases/releases/download/v0.2.0-preview.1/VaultProspector-0.2.0-preview.1-win-x64.msi",
-          "sha256": "DC15AF609EE6D55933551D24339DB914060E9616D40604D2AD9F10E7625EA4F2",
-          "productCode": "{BB911A46-EEC3-4792-A939-B0CF5F5F8D05}",
-          "displayNamePattern": "^Vault\\ Prospector",
-          "publisherPattern": "^Hybrid\\ Solutions\\ Cloud$",
           "silentArgs": []
         }
       ]
@@ -12428,15 +12495,15 @@
     },
     {
       "id": "icsharpcode.ILSpy",
-      "version": "11.2.0.10050",
+      "version": "11.3.0.10298",
       "displayName": "icsharpcode.ILSpy",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.2/ILSpy_Installer_11.2.0.10050-x64.msi",
-          "sha256": "1113E636564F085D9DA14DD736E10F73AA463FC28C6CBB400BD58885DFFD4208",
-          "productCode": "{A12FDAB1-731B-4A98-9749-D4817EA699EE}",
+          "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_Installer_11.3.0.10298-x64.msi",
+          "sha256": "93B7454E4D048150F958BB6393338C6283E98D88760370566E59758D4C294C28",
+          "productCode": "{A12FDAB1-731B-4A98-9749-D4817EB69AE6}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -12444,9 +12511,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.2/ILSpy_Installer_11.2.0.10050-arm64.msi",
-          "sha256": "96B1608E8D971EEE029FF4AB5D579BCFE044B07AC92B1E7A9259FB655EC88B9B",
-          "productCode": "{A12FDAB1-731B-4A98-9749-D4817EA699EE}",
+          "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_Installer_11.3.0.10298-arm64.msi",
+          "sha256": "BDB4EC7FFFBF4C89CE752675E91B78EF733CDBABB6ADDF4EA3F83CED5DFD43A4",
+          "productCode": "{A12FDAB1-731B-4A98-9749-D4817EB69AE6}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -12691,6 +12758,23 @@
       ]
     },
     {
+      "id": "INotSleep.Detour",
+      "version": "0.7.3",
+      "displayName": "INotSleep.Detour",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/INotSleep/Detour/releases/download/v0.7.3/Detour_0.7.3_x64_en-US.msi",
+          "sha256": "10177F3DB232A4EE74D3BBA50925CE698CD8FE5F79BF2D6ACA3A2E172C849AD0",
+          "productCode": "{F115D91B-3B55-4D78-992F-A17A32A69268}",
+          "displayNamePattern": "^Detour",
+          "publisherPattern": "^detour$",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
       "id": "Insco.PicGuard",
       "version": "5.0.5",
       "displayName": "Insco.PicGuard",
@@ -12746,15 +12830,15 @@
     },
     {
       "id": "InstaZDLL.WaveFlow",
-      "version": "2.5.0",
+      "version": "2.6.0",
       "displayName": "InstaZDLL.WaveFlow",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/InstaZDLL/WaveFlow/releases/download/v2.5.0/WaveFlow_2.5.0_windows-x86_64.msi",
-          "sha256": "9EB88D365E350B35C01AE077E02F2B3EE3364DE698A4673D49998F7E4A0A6633",
-          "productCode": "{1FBFEB39-9F32-4E77-B9F9-0BD9E35DAAF1}",
+          "url": "https://github.com/InstaZDLL/WaveFlow/releases/download/v2.6.0/WaveFlow_2.6.0_windows-x86_64.msi",
+          "sha256": "FD8EE71E2B5D70A658FCCB72DD1DF487C1924B25F09681D9851023621FC789CC",
+          "productCode": "{421EC28A-7D6A-413A-AA59-08441986A130}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -12983,15 +13067,15 @@
     },
     {
       "id": "IvanCharapanau.Harbor",
-      "version": "0.5.22",
+      "version": "0.5.23",
       "displayName": "IvanCharapanau.Harbor",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/av/harbor/releases/download/v0.5.22/Harbor_0.5.22_x64_en-US.msi",
-          "sha256": "C37803B560379D613EBE824B20B2925D4BDDCE3E6C2F4335AF4036ABDA0D2E1F",
-          "productCode": "{5E4A426B-A661-454D-8EB5-7496EB823715}",
+          "url": "https://github.com/av/harbor/releases/download/v0.5.23/Harbor_0.5.23_x64_en-US.msi",
+          "sha256": "2110D8F6333ABDE97DB3B5F9353D2C89BA66CD7F2CE7385331AE481DA936E922",
+          "productCode": "{5D215970-D925-4AA6-989C-7CFB1626A676}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -13102,15 +13186,15 @@
     },
     {
       "id": "jcardama.LeopardWM",
-      "version": "0.4.5",
+      "version": "0.4.7",
       "displayName": "jcardama.LeopardWM",
       "installers": [
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/jcardama/LeopardWM/releases/download/v0.4.5/LeopardWM-0.4.5-arm64.msi",
-          "sha256": "4E10F2018B7FC78B7A0E99257E9579071691FB627D43D3429AE9D9A19BD04672",
-          "productCode": "{3618C041-F8C1-4582-A929-8D814B262294}",
+          "url": "https://github.com/jcardama/LeopardWM/releases/download/v0.4.7/LeopardWM-0.4.7-arm64.msi",
+          "sha256": "94E5397D9BF16E884768B95244A4095F603F78E1047DA97A2229CC4463A9FBDD",
+          "productCode": "{87EFA06B-90D8-415D-B8A6-6BB2D3EE6D01}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -13180,15 +13264,15 @@
     },
     {
       "id": "JGraph.Draw",
-      "version": "33.0.6",
+      "version": "33.0.9",
       "displayName": "JGraph.Draw",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-33.0.6.msi",
-          "sha256": "C1DE5F1071B5D603E31CD55DC0AFC08F4F8B9782A82E0C0CBFBB16FEBF4EA24E",
-          "productCode": "{BD92CD93-E7DE-477D-B47D-A91ED9E7EA87}",
+          "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-33.0.9.msi",
+          "sha256": "2B805CFBEC694D152B936CC7C24EC593D10232A555488B658D67355A208704AE",
+          "productCode": "{6A3BE677-5A80-4D8F-B735-22991949CE84}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -13319,15 +13403,15 @@
     },
     {
       "id": "JulianAlarcon.ProspectMail",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "displayName": "JulianAlarcon.ProspectMail",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect-Mail-1.3.2.msi",
-          "sha256": "B2F408C6904C9ADB96109F5E53FC7363FF9F09B522B9F3FEBA2B572A96E948EE",
-          "productCode": "{201E6FE8-BE5A-41A7-81FB-59FBED8A4B5B}",
+          "url": "https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect-Mail-1.3.3.msi",
+          "sha256": "ADBC742FFB060064EDEA2ABD48A14C2B6BF530444878277B2597970E2A2E5BF0",
+          "productCode": "{040C80C4-0C5C-4CF9-87C1-68C11A6F252A}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -13335,9 +13419,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect-Mail-1.3.2-arm64.msi",
-          "sha256": "EFE6F545F4F834A760050D02F53E6B3C0A36DA84DE6166A68FEF10020E38670E",
-          "productCode": "{92518034-9339-43B6-94CE-EAB0E1F10317}",
+          "url": "https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect-Mail-1.3.3-arm64.msi",
+          "sha256": "9AB8B4DD9F02CBD36888D63442CDEFA325B952FBFA883ACE1F78A0A4EB9FF4B4",
+          "productCode": "{917755AB-C510-4D20-9947-595958ABCC44}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -13346,15 +13430,15 @@
     },
     {
       "id": "junegunn.fzf",
-      "version": "0.76.0",
+      "version": "0.77.0",
       "displayName": "junegunn.fzf",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_amd64.msi",
-          "sha256": "ABE9F91E541E2B46683BDAF8528E845C23F230A5A16971FA89242999D9290E54",
-          "productCode": "{7BF0D356-B652-424E-AE6E-B9C62F5CE614}",
+          "url": "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-windows_amd64.msi",
+          "sha256": "815AF6C2303994D10FC4D9622434ACF7A955A09D439868321D05296DD5943861",
+          "productCode": "{B7FB928A-8289-442F-BF5A-98BD5B6E0C9D}",
           "displayNamePattern": "",
           "publisherPattern": "^junegunn$",
           "silentArgs": []
@@ -13362,9 +13446,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_arm64.msi",
-          "sha256": "77BFFFC75B707B72683AECE6797E73D19F4759F513E6C7984EDF8515301472E1",
-          "productCode": "{1ABA2252-071A-4C0E-BE54-A11998FB5D02}",
+          "url": "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-windows_arm64.msi",
+          "sha256": "FCAE05B621377960DB97F6FFE86F0F4F75B01A6E3E2E77F07CD9F50F0FCE3460",
+          "productCode": "{0B6F9D67-A769-486D-A4B5-5AB5B99B2E19}",
           "displayNamePattern": "",
           "publisherPattern": "^junegunn$",
           "silentArgs": []
@@ -13451,15 +13535,15 @@
     },
     {
       "id": "Kamjin.Chatless",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "displayName": "Kamjin.Chatless",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/kamjin3086/chatless/releases/download/v0.9.0/Chatless_0.9.0_x64_en-US.msi",
-          "sha256": "52C6520736808438B0AE32B3AA00CE5556117D7DAD69EA889C5451EA2874DB89",
-          "productCode": "{FFA6EACD-C1FF-4F9D-A1A1-E4C03929C67A}",
+          "url": "https://github.com/kamjin3086/chatless/releases/download/v0.9.1/Chatless_0.9.1_x64_en-US.msi",
+          "sha256": "A7CC492787CCFBD21CFCE3D54EB826786BECE82FBBD6840A3A97E13B8C8F44E9",
+          "productCode": "{E0296C5C-4C98-49C7-B166-95C2D5440E0A}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -13634,15 +13718,15 @@
     },
     {
       "id": "KerioTechnologiesInc.KerioOutlookConnector.OfflineEdition",
-      "version": "10.0.9507",
+      "version": "10.0.10320",
       "displayName": "KerioTechnologiesInc.KerioOutlookConnector.OfflineEdition",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "msi",
-          "url": "https://cdn.kerio.com/dwn/connect/connect-10.0.8-9507/kerio-connect-koff-10.0.8-9507-p2-win32.msi",
-          "sha256": "713A99D87D31A00244BC72219A36DEB334666F2496753A16C550AB7D371E1434",
-          "productCode": "{bc7ee91d-44c9-4101-a405-cd5e347aa36f}",
+          "url": "https://cdn.kerio.com/dwn/connect/connect-10.0.9-10320/kerio-connect-koff-10.0.9-10320-p2-win32.msi",
+          "sha256": "9F30FD1BD5D362F6DA1D0E90CFE635DCD399433B3E1A65D96214758B65369983",
+          "productCode": "{9955582f-5505-4dde-88db-26b820ec55a2}",
           "displayNamePattern": "^Kerio\\ Outlook\\ Connector\\ \\(Offline\\ Edition\\)",
           "publisherPattern": "",
           "silentArgs": []
@@ -13650,9 +13734,9 @@
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://cdn.kerio.com/dwn/connect/connect-10.0.8-9507/kerio-connect-koff-10.0.8-9507-p2-win64.msi",
-          "sha256": "A8634133BD2E15B9C35DBBCFE7CEA052E2D5022928E2B77A8AC6EBDC4D4F7F95",
-          "productCode": "{017ce0fa-3a7b-4ebb-99d6-6e488768aa39}",
+          "url": "https://cdn.kerio.com/dwn/connect/connect-10.0.9-10320/kerio-connect-koff-10.0.9-10320-p2-win64.msi",
+          "sha256": "F10482B7E56B729FEEC6693E0013808B32965CBB842C99F60D652AE4F794D12A",
+          "productCode": "{d9565293-48f2-4124-aadd-16af60985b9b}",
           "displayNamePattern": "^Kerio\\ Outlook\\ Connector\\ \\(Offline\\ Edition\\)",
           "publisherPattern": "",
           "silentArgs": []
@@ -13738,6 +13822,33 @@
       ]
     },
     {
+      "id": "KIR.Szafir",
+      "version": "2.0.0.711",
+      "displayName": "KIR.Szafir",
+      "installers": [
+        {
+          "architecture": "x86",
+          "installerType": "wix",
+          "url": "https://cdn.elektronicznypodpis.pl/Szafir/Szafir_2.0.0_b711_x86_jre11.msi",
+          "sha256": "7666F713B1E0BB9A6F14D4909DBBDF8C3B972FA453EDEE7A0F7323B6A3EC6D20",
+          "productCode": "{1F551550-26A3-46B6-B2D5-A2CE5BD8D171}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        },
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://cdn.elektronicznypodpis.pl/Szafir/Szafir_2.0.0_b711_x64_jre11.msi",
+          "sha256": "FEEFA962D10BB98CAC20499E4F651F8AECDCFEE8C0C71B86337E41983BBD3B15",
+          "productCode": "{A7F82FDB-1DBA-4E45-9C7A-8E0AFA1F356B}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
       "id": "kisChang.ZenSSH",
       "version": "0.6.0",
       "displayName": "kisChang.ZenSSH",
@@ -13756,15 +13867,15 @@
     },
     {
       "id": "Kitware.CMake",
-      "version": "4.4.4",
+      "version": "4.5.2",
       "displayName": "Kitware.CMake",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "wix",
-          "url": "https://github.com/Kitware/CMake/releases/download/v4.4.4/cmake-4.4.4-windows-i386.msi",
-          "sha256": "024A2AFBC59A145081E3C68FA8C916FC130DE30E8782F5B897E05946182C1199",
-          "productCode": "{CB23E09B-5373-47E0-9883-510564DD5603}",
+          "url": "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-i386.msi",
+          "sha256": "2C3D4FAFB1FB1A9ABC7EB7F31DA4BE833227EB8F29FBC01CC357052DB76C0073",
+          "productCode": "{24B8B708-6E0A-4982-A7E8-F3A322F4E085}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -13772,9 +13883,9 @@
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/Kitware/CMake/releases/download/v4.4.4/cmake-4.4.4-windows-x86_64.msi",
-          "sha256": "F7AAC962E8EEA82C0A1C603BB11EE3514806A43A35147D5B1E9D69926FFD7D7E",
-          "productCode": "{0DEA00BE-9AC0-4348-839D-8EFDCCBD3205}",
+          "url": "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-x86_64.msi",
+          "sha256": "87E40DF3F28AB18E12F01E5BAA9E76664A6AD2AC0D3D8AA5FD8EC4534676D69E",
+          "productCode": "{20A53CF5-EEF9-46D3-A462-0E2BED0D63AE}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -13782,9 +13893,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/Kitware/CMake/releases/download/v4.4.4/cmake-4.4.4-windows-arm64.msi",
-          "sha256": "FA7B42F30E0F941F253A6501D9421ECB7656AC311A74975E0A11CAC73067C487",
-          "productCode": "{27A3BDFF-6499-4C43-AC9E-9166AF452743}",
+          "url": "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-arm64.msi",
+          "sha256": "889039BCAA94CAA4034A56EF67C1BE4C2939CC1B817A560EEAE1683A0EED475C",
+          "productCode": "{9490EC02-C4A5-436C-A132-A83A2F202BAF}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -13870,6 +13981,33 @@
       ]
     },
     {
+      "id": "koyasi777.Mozkey",
+      "version": "1.0.0",
+      "displayName": "koyasi777.Mozkey",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "msi",
+          "url": "https://github.com/koyasi777/mozkey/releases/download/v1.0.0/Mozkey_v1.0.0_x64.msi",
+          "sha256": "A779F0FC09366100778C469923BD94AFF2A52AA69B4D23E8D0258395C60547F6",
+          "productCode": "{41428C30-203E-4742-80EE-762BF1CDB343}",
+          "displayNamePattern": "^Mozkey",
+          "publisherPattern": "^koyasi777$",
+          "silentArgs": []
+        },
+        {
+          "architecture": "arm64",
+          "installerType": "msi",
+          "url": "https://github.com/koyasi777/mozkey/releases/download/v1.0.0/Mozkey_v1.0.0_arm64.msi",
+          "sha256": "61F879637D84863DCF159844A86DBEBC4EFB54B00C42893EA09FC2668A68A999",
+          "productCode": "{B4CED664-E9A8-4DD5-9788-BE36E2528755}",
+          "displayNamePattern": "^Mozkey",
+          "publisherPattern": "^koyasi777$",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
       "id": "ksnip.ksnip",
       "version": "1.10.1",
       "displayName": "ksnip.ksnip",
@@ -13905,15 +14043,15 @@
     },
     {
       "id": "KuestenLogik.Bowire",
-      "version": "2.9.0",
+      "version": "2.20.1",
       "displayName": "KuestenLogik.Bowire",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/Kuestenlogik/Bowire/releases/download/v2.9.0/Bowire-2.9.0-x64.msi",
-          "sha256": "612DC486F7B0679BA1B9246558ECB3D76537E347413BF117C2F0077704145230",
-          "productCode": "{6D615DDA-C7F6-4EE6-9448-C12500F6FD2E}",
+          "url": "https://github.com/Kuestenlogik/Bowire/releases/download/v2.20.1/Bowire-2.20.1-x64.msi",
+          "sha256": "9656469788D10DC69FEF0C19150C6FB51B68A3029CEDC6DDA6CD149CA82F7D05",
+          "productCode": "{894C3B6B-B557-4F20-93FA-5D8A2BE9F23A}",
           "displayNamePattern": "^Bowire",
           "publisherPattern": "^Küstenlogik$",
           "silentArgs": []
@@ -13921,9 +14059,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/Kuestenlogik/Bowire/releases/download/v2.9.0/Bowire-2.9.0-arm64.msi",
-          "sha256": "3FF3B29CF59987AC6A98FC2F13D26D05564B27CB9536A6726D7A755751E11433",
-          "productCode": "{670AD8CD-6813-451A-8DDB-9B0092C3F045}",
+          "url": "https://github.com/Kuestenlogik/Bowire/releases/download/v2.20.1/Bowire-2.20.1-arm64.msi",
+          "sha256": "022E5766D26F6501FA9ADCCF5ECD6EBCA308401F482A062F9DA470A8259E093C",
+          "productCode": "{D0DCB46B-2D65-4C0D-B476-13B710E5447A}",
           "displayNamePattern": "^Bowire",
           "publisherPattern": "^Küstenlogik$",
           "silentArgs": []
@@ -13969,15 +14107,15 @@
     },
     {
       "id": "LasseMarkusRautiainen.TextEditorPro",
-      "version": "38.1.1",
+      "version": "39.0.0",
       "displayName": "LasseMarkusRautiainen.TextEditorPro",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "wix",
           "url": "https://www.texteditor.pro/downloads/TextEditorPro32.msi",
-          "sha256": "B7A7C91D85BABAB411F7D66A8A76D19715D1059D4111ED60D7FD874B9AA47552",
-          "productCode": "{FB11552D-89E7-48BA-A236-8DB018710386}",
+          "sha256": "FE272B065E3C43F01AD78B4D0E36DF8B4A1B4354D269E8CD5C7767A800691453",
+          "productCode": "{63EC9DC7-D4C3-4DEF-8106-90121BE3FEFA}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -13986,8 +14124,8 @@
           "architecture": "x64",
           "installerType": "wix",
           "url": "https://www.texteditor.pro/downloads/TextEditorPro64.msi",
-          "sha256": "539A3EE127B4FD9B451AFDCDC1804D141877A9847D163C308018380D7A276EE4",
-          "productCode": "{7D9F5845-C270-4128-B77C-4CAD53E8D40C}",
+          "sha256": "E01CBEEFD3A5629493D0DA1C4702F5577DE1913A5E3CB3DBC04B4B671E7AC9F6",
+          "productCode": "{873491DE-8053-4C63-B766-F6B0D4E618BC}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -14040,15 +14178,15 @@
     },
     {
       "id": "lbjlaq.AntigravityTools",
-      "version": "5.0.7",
+      "version": "5.0.8",
       "displayName": "lbjlaq.AntigravityTools",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/lbjlaq/Antigravity-Manager/releases/download/v5.0.7/Antigravity.Tools_5.0.7_x64_en-US.msi",
-          "sha256": "102236CF17610E6459814687ACABDD7850F1C414853E7F53BFFE8A5533197109",
-          "productCode": "{7938736D-9799-4206-B385-F8D49A79CD01}",
+          "url": "https://github.com/lbjlaq/Antigravity-Manager/releases/download/v5.0.8/Antigravity.Tools_5.0.8_x64_en-US.msi",
+          "sha256": "1EA8F824D0BE84168D7DF9747E07A4DD1633EF4F67C1F70AE48A03703784B8DB",
+          "productCode": "{FC1CC16B-BF28-4433-927F-886FDF96AB91}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -14101,15 +14239,15 @@
     },
     {
       "id": "Learnpulse.Screenpresso",
-      "version": "2.4.7.0",
+      "version": "2.4.10.0",
       "displayName": "Learnpulse.Screenpresso",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://cdn.screenpresso.com/binaries/releases/v2-4-07-000/dotnet47/ScreenpressoSetup.msi",
-          "sha256": "2AD5597F89E12248B4CF61DC85A77A3B1C43A53FF024A2A7D30383B39CC79C09",
-          "productCode": "{403020bd-29ba-4ea2-8c4f-3d89026993f8}",
+          "url": "https://cdn.screenpresso.com/binaries/releases/v2-4-10-000/dotnet47/ScreenpressoSetup.msi",
+          "sha256": "E799E0B1A01ED0CE1A1EC488998D6870466D6778B321C51359127D45EEFAA20A",
+          "productCode": "{b15f8688-a3ca-43a1-94df-6f58e60e9765}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -14859,15 +14997,15 @@
     },
     {
       "id": "ManicTime.ManicTime",
-      "version": "26.3.2.0",
+      "version": "26.3.3.0",
       "displayName": "ManicTime.ManicTime",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://cdn.manictime.com/setup/v2026_3_2_0/manictime-setup-2026.3.2.0-win-x64.msi",
-          "sha256": "EF6B087979625FE59845987E0F2CB6533DAE1A5749BC438E19EADAD7A3ED5C85",
-          "productCode": "{A7EF11BE-0397-4ADE-BABE-4E5A217F1A33}",
+          "url": "https://cdn.manictime.com/setup/v2026_3_3_0/manictime-setup-2026.3.3.0-win-x64.msi",
+          "sha256": "0619BF02DCD73EB81FC45508C774CE89F5A4BC8E0D170E025A910958DE656CD1",
+          "productCode": "{D04FE3F9-846B-4F2C-8C21-20D420F802E8}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -14875,9 +15013,9 @@
         {
           "architecture": "x86",
           "installerType": "wix",
-          "url": "https://cdn.manictime.com/setup/v2026_3_2_0/manictime-setup-2026.3.2.0-win-x86.msi",
-          "sha256": "CA72398A44F2F7088990786A5ACB955BF194CDA075135893D5845FE511A9F9D1",
-          "productCode": "{07739F40-2D98-4AD7-8F93-AA058E415C25}",
+          "url": "https://cdn.manictime.com/setup/v2026_3_3_0/manictime-setup-2026.3.3.0-win-x86.msi",
+          "sha256": "C0800EF628FCCF74A5C06D7E7E1922B0704976B82C64CD0316E32048D2D0354B",
+          "productCode": "{80EA6FD4-A649-43C7-BA60-40F32B15777F}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -15093,15 +15231,15 @@
     },
     {
       "id": "mayocream.koharu",
-      "version": "0.127.2",
+      "version": "0.128.0",
       "displayName": "mayocream.koharu",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/koharu-rs/koharu/releases/download/0.127.2/Koharu_0.127.2_x64_en-US.msi",
-          "sha256": "35CEA795DC9521DE09FE57F15A921B05B671AD11B82CA5EDBC7C684F03000FE6",
-          "productCode": "{46AF570B-4C25-4FFF-AA90-FF46AA8E8418}",
+          "url": "https://github.com/koharu-rs/koharu/releases/download/0.128.0/Koharu_0.128.0_x64_en-US.msi",
+          "sha256": "F8833403598477D6C8D285E46F954455CFED68E992789D12C63A04BF422CBCCE",
+          "productCode": "{A74475CC-0041-4C7A-B089-5950741FEB6B}",
           "displayNamePattern": "",
           "publisherPattern": "^Koharu$",
           "silentArgs": []
@@ -17354,6 +17492,33 @@
       ]
     },
     {
+      "id": "Microsoft.Surface.DiagnosticToolkitForBusiness",
+      "version": "2.239.139",
+      "displayName": "Microsoft.Surface.DiagnosticToolkitForBusiness",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "msi",
+          "url": "https://download.microsoft.com/download/528d8510-5b01-42a9-a02e-5eb82dc7ac50/Surface_Diagnostic_Toolkit_for_Business_v2.239.250501.msi",
+          "sha256": "0450F4E1C75085D63F7F492670E9B436745FB6F0F1D1EB4F4833522A4FDAE089",
+          "productCode": "{14511B28-4908-433A-A8CD-9BC11703DA94}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        },
+        {
+          "architecture": "x86",
+          "installerType": "msi",
+          "url": "https://download.microsoft.com/download/528d8510-5b01-42a9-a02e-5eb82dc7ac50/Surface_Diagnostic_Toolkit_for_Business_v2.239.250501_x86.msi",
+          "sha256": "9D5496CECF9074CB0AA747320E3C38CB421AF8B1C6FFDD15D1C2333C85B8264E",
+          "productCode": "{92B066C6-4576-4272-9A94-96C90C8C8C81}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
       "id": "Microsoft.SyncFramework.CoreComponents",
       "version": "2.1.1648.0",
       "displayName": "Microsoft.SyncFramework.CoreComponents",
@@ -18747,15 +18912,15 @@
     },
     {
       "id": "Minibee.Viewer",
-      "version": "0.15.2",
+      "version": "0.16.0",
       "displayName": "Minibee.Viewer",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/PanteraPolnocy/Minibee-Viewer/releases/download/0.15.2/windows_Minibee-Viewer_0.15.2_x64.msi",
-          "sha256": "1871C0180533C93B60066A0E7EFD01200DDA5B7BC0CDBAC1C6C83111CCBF205A",
-          "productCode": "{225A7E1B-22A0-4883-9479-BCE3CFADD27C}",
+          "url": "https://github.com/PanteraPolnocy/Minibee-Viewer/releases/download/0.16.0/windows_Minibee-Viewer_0.16.0_x64.msi",
+          "sha256": "63801541ADE890DB0A1E112B4498B39072689A68005151203BC4D112292A869C",
+          "productCode": "{D13E111B-91EA-4DF7-9F91-F4D53E9EF352}",
           "displayNamePattern": "",
           "publisherPattern": "^Pantera\\ Polnocy$",
           "silentArgs": []
@@ -19018,15 +19183,15 @@
     },
     {
       "id": "MRHConsultants.ChatAttic",
-      "version": "2.0.10",
+      "version": "2.0.13",
       "displayName": "MRHConsultants.ChatAttic",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://chatattic.com/downloads/ChatAttic-2.0.10.msi",
-          "sha256": "ADA64AB76B10692EA017BD737D3DB40EC17D8BE415E1FDBB75FE2F5286F2F8D9",
-          "productCode": "{799355AD-3D58-343A-9B67-5F0D8C77B974}",
+          "url": "https://chatattic.com/downloads/ChatAttic-2.0.13.msi",
+          "sha256": "6EE3A8854CFA44C0F8CE6FF32B324948BA6F972EB396052CD8F205A38C5B3A03",
+          "productCode": "{C7200958-CB62-336C-B143-333BD81161D0}",
           "displayNamePattern": "^ChatAttic",
           "publisherPattern": "^M\\.R\\.H\\.\\ Consultants\\ Inc\\.$",
           "silentArgs": []
@@ -19035,15 +19200,15 @@
     },
     {
       "id": "MRHConsultants.ContactAttic",
-      "version": "2.0.10",
+      "version": "2.0.13",
       "displayName": "MRHConsultants.ContactAttic",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://contactattic.com/downloads/ContactAttic-2.0.10.msi",
-          "sha256": "A990479C0227873320BCEBD19E5E8F16916DD229F867F4ACA7BACC5D7C76A532",
-          "productCode": "{34D9D9CA-A0C2-3835-BB62-D480DA5B7A32}",
+          "url": "https://contactattic.com/downloads/ContactAttic-2.0.13.msi",
+          "sha256": "7F76301E81D23A5AA394840CAD12C825764DA911D3181AC2D7F03B6D4475DCD5",
+          "productCode": "{F950FDA8-E44F-31FD-A16F-D6B8AAB6AE40}",
           "displayNamePattern": "^ContactAttic",
           "publisherPattern": "^M\\.R\\.H\\.\\ Consultants\\ Inc\\.$",
           "silentArgs": []
@@ -19052,15 +19217,15 @@
     },
     {
       "id": "MRHConsultants.DocAttic",
-      "version": "2.0.10",
+      "version": "2.0.13",
       "displayName": "MRHConsultants.DocAttic",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://docattic.com/downloads/DocAttic-2.0.10.msi",
-          "sha256": "C90BF0A4D7D18D7E866DA36339AAEA8B242EE2DDEF8366E69E8EE8CB4605C0BA",
-          "productCode": "{E6600F9A-CF39-331A-B5F2-6F4CA4376E19}",
+          "url": "https://docattic.com/downloads/DocAttic-2.0.13.msi",
+          "sha256": "ED6D2AF25AC2137E729E2EEC4A86B9350460D36318416EB69294C5EB4CF24A3B",
+          "productCode": "{ED29A8B7-F681-34A2-8707-B6FBC26920F5}",
           "displayNamePattern": "^DocAttic",
           "publisherPattern": "^M\\.R\\.H\\.\\ Consultants\\ Inc\\.$",
           "silentArgs": []
@@ -19069,15 +19234,15 @@
     },
     {
       "id": "MRHConsultants.EmailAttic",
-      "version": "2.0.10",
+      "version": "2.0.13",
       "displayName": "MRHConsultants.EmailAttic",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://emailattic.com/downloads/EmailAttic-2.0.10.msi",
-          "sha256": "A9A122EE69EC8DEB74DF5F377359CAAE082DEB032423EA5EAABAF2B343A8ED88",
-          "productCode": "{D6653F91-2D99-3A3F-8781-B38819739060}",
+          "url": "https://emailattic.com/downloads/EmailAttic-2.0.13.msi",
+          "sha256": "E8A9B011DF74F6F4472EA7C5405E4DCBF57EF52FA3E7519FC481D1EDB034286A",
+          "productCode": "{4DF06D11-6B59-3F3B-90A3-C17C3CE47077}",
           "displayNamePattern": "^EmailAttic",
           "publisherPattern": "^M\\.R\\.H\\.\\ Consultants\\ Inc\\.$",
           "silentArgs": []
@@ -19086,15 +19251,15 @@
     },
     {
       "id": "MRHConsultants.PictureAttic",
-      "version": "2.0.10",
+      "version": "2.0.13",
       "displayName": "MRHConsultants.PictureAttic",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://pictureattic.com/downloads/PictureAttic-2.0.10.msi",
-          "sha256": "5950910AE32DA0D93A80EC1B706D800D01487F5056C1BD0FF51677A2C5A9BF85",
-          "productCode": "{358D940B-7156-341F-9E6C-41CD04ECF66C}",
+          "url": "https://pictureattic.com/downloads/PictureAttic-2.0.13.msi",
+          "sha256": "C9814546514EB074097F69C235F7C87645F7721028B11F1B6A4919BACD19C0E9",
+          "productCode": "{9238936E-B999-3F96-BB05-1A5E27E27700}",
           "displayNamePattern": "^PictureAttic",
           "publisherPattern": "^M\\.R\\.H\\.\\ Consultants\\ Inc\\.$",
           "silentArgs": []
@@ -19249,15 +19414,15 @@
     },
     {
       "id": "MySolutionsNORDIC.NSClient++",
-      "version": "0.28.1",
+      "version": "0.29.0",
       "displayName": "MySolutionsNORDIC.NSClient++",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "wix",
-          "url": "https://github.com/mickem/nscp/releases/download/0.28.1/NSCP-0.28.1-Win32-legacy-xp.msi",
-          "sha256": "4D358C82794244159490811CCD7DD43636B6FFD133CCD559CF8D5E2E13FB2ABB",
-          "productCode": "{BA19317C-A712-4402-B66F-074A5D204358}",
+          "url": "https://github.com/mickem/nscp/releases/download/0.29.0/NSCP-0.29.0-Win32-legacy-xp.msi",
+          "sha256": "C12B55AB77D1612374E160E80CF164BC05B18F4172B278B394208C8EB3B4013D",
+          "productCode": "{5A75435D-C188-4E07-AFE6-1B3FFCBE196B}",
           "displayNamePattern": "^NSClient\\+\\+\\ \\(x86\\)",
           "publisherPattern": "",
           "silentArgs": []
@@ -19265,9 +19430,9 @@
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/mickem/nscp/releases/download/0.28.1/NSCP-0.28.1-x64.msi",
-          "sha256": "E6D97B39148E7CBC19B960A0B43091BF184477D774E24AD7F07D562FAE9E92D7",
-          "productCode": "{EBA867AA-8A0C-479F-9DFF-10D7B65A50B7}",
+          "url": "https://github.com/mickem/nscp/releases/download/0.29.0/NSCP-0.29.0-x64.msi",
+          "sha256": "710E7F679BDDA101DA861E933A85051C73003F359ACB08808E179D20C1A52C85",
+          "productCode": "{500463B3-8237-4BC0-8649-7ECF8A3B04A4}",
           "displayNamePattern": "^NSClient\\+\\+\\ \\(x64\\)",
           "publisherPattern": "",
           "silentArgs": []
@@ -19276,15 +19441,15 @@
     },
     {
       "id": "nabdev.iloader",
-      "version": "2.4.5",
+      "version": "2.4.8",
       "displayName": "nabdev.iloader",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/nab138/iloader/releases/download/v2.4.5/iloader-windows-x64.msi",
-          "sha256": "362226D37094548ADFFCBA5E986281CDC67B3A535E80E8E5A0C615F3E5B45EC9",
-          "productCode": "{E5DA5BD8-456E-443E-96AC-9B126BAD40E3}",
+          "url": "https://github.com/nab138/iloader/releases/download/v2.4.8/iloader-windows-x64.msi",
+          "sha256": "7F815D1028060B366A163A36B7EA60D58C8BAE715666E27CE14B79E975D576C4",
+          "productCode": "{C225CB25-0D98-447B-936F-E526607DBD8A}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -19431,15 +19596,15 @@
     },
     {
       "id": "NathanBeals.WinSSH-Pageant",
-      "version": "2.3.1",
+      "version": "2.4.2",
       "displayName": "NathanBeals.WinSSH-Pageant",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "wix",
-          "url": "https://github.com/ndbeals/winssh-pageant/releases/download/v2.3.1/winssh-pageant-v2.3.1_386.msi",
-          "sha256": "AE3943A5A1953CC4630AF3B44A07B5FFD2E6A829EBDFBF42D79F2F3F6C16C984",
-          "productCode": "{7EFFD41D-DA6C-4464-BF07-9C87B0D79F5B}",
+          "url": "https://github.com/ndbeals/winssh-pageant/releases/download/v2.4.2/winssh-pageant-v2.4.2_386.msi",
+          "sha256": "4B9D105DE225F8564A8845AF22C8DF07198795F8EA5EA570B79B65F2000AD166",
+          "productCode": "{2136D5EE-555A-44CD-8911-C89BC87F074A}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -19447,9 +19612,9 @@
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/ndbeals/winssh-pageant/releases/download/v2.3.1/winssh-pageant-v2.3.1_amd64.msi",
-          "sha256": "D2E857B2BBD12ABAE9D7B7E3D54B284F9AD901C5E8AF38CDCC6DEB5556D95093",
-          "productCode": "{602B7902-5435-4BE7-91E6-B4275C3AB74C}",
+          "url": "https://github.com/ndbeals/winssh-pageant/releases/download/v2.4.2/winssh-pageant-v2.4.2_amd64.msi",
+          "sha256": "FBC92E4291734A6CAFC673C90A398B161964ECAE30F5643DB2B65317C02983D5",
+          "productCode": "{4217E2ED-3EBA-42AE-A4D2-3E83BF4CA260}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -19495,15 +19660,15 @@
     },
     {
       "id": "Navidrome.Navidrome",
-      "version": "0.65.0",
+      "version": "0.66.0",
       "displayName": "Navidrome.Navidrome",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "wix",
-          "url": "https://github.com/navidrome/navidrome/releases/download/v0.65.0/navidrome_0.65.0_windows_386_installer.msi",
-          "sha256": "5F2E9114CA44F7FCCB542454F7EEA7D50BAB55EC1EC5C9787745F171685A208C",
-          "productCode": "{4C2A7B73-8192-4ADF-8164-F969B1FBC829}",
+          "url": "https://github.com/navidrome/navidrome/releases/download/v0.66.0/navidrome_0.66.0_windows_386_installer.msi",
+          "sha256": "15E814E9D908C1E9863C8F1635CBEFA51AB23D8C26956541DF65BFA92C272E4A",
+          "productCode": "{07F5B5E2-13DC-42D6-A4AC-D614A2C95041}",
           "displayNamePattern": "",
           "publisherPattern": "^Deluan$",
           "silentArgs": []
@@ -19511,9 +19676,9 @@
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/navidrome/navidrome/releases/download/v0.65.0/navidrome_0.65.0_windows_amd64_installer.msi",
-          "sha256": "06936EDFD69AB0CF9F2D806678D1DFFCDEBC111FA75BA8716003F889BC8AA31A",
-          "productCode": "{F8EE219B-07AE-4142-9557-302E725BEA17}",
+          "url": "https://github.com/navidrome/navidrome/releases/download/v0.66.0/navidrome_0.66.0_windows_amd64_installer.msi",
+          "sha256": "93F32FC7D3FF2DE447A10D81AE64F1062E5233BBBAF23532F3A6F2CFA9CEB269",
+          "productCode": "{2AAC8B35-9322-458E-853B-58401AE37D28}",
           "displayNamePattern": "",
           "publisherPattern": "^Deluan$",
           "silentArgs": []
@@ -19566,15 +19731,15 @@
     },
     {
       "id": "nekename.OpenDeck",
-      "version": "2.14.3",
+      "version": "2.14.4",
       "displayName": "nekename.OpenDeck",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/nekename/OpenDeck/releases/download/v2.14.3/OpenDeck_2.14.3_x64_en-US.msi",
-          "sha256": "27C601680724AC326C7A7BA102BD07EEDE97B19DD2F937D913DB4EAF481F9828",
-          "productCode": "{A77C6199-D91D-4677-9E12-5D81D928C52C}",
+          "url": "https://github.com/nekename/OpenDeck/releases/download/v2.14.4/OpenDeck_2.14.4_x64_en-US.msi",
+          "sha256": "57EE971E3561205FF0E349D64F2DF16BC9D907B6D1A5D471DEEBBEFC87DC0A9D",
+          "productCode": "{A6C41533-7D8D-4B2D-AA3A-4AB8AE899E38}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -19627,15 +19792,15 @@
     },
     {
       "id": "Netbird.Netbird",
-      "version": "0.85.2",
+      "version": "0.86.1",
       "displayName": "Netbird.Netbird",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.2/netbird_installer_0.85.2_windows_amd64.msi",
-          "sha256": "5CBB8A758EF546626BA5C2819942167DE3A5DB85B1BD2B96B5512C2B35EDD445",
-          "productCode": "{158451F5-D99E-4DBD-8736-0FCF6D8B4124}",
+          "url": "https://github.com/netbirdio/netbird/releases/download/v0.86.1/netbird_installer_0.86.1_windows_amd64.msi",
+          "sha256": "122E3A0D97A11082BBB596115958800FDFA1A63DA7677E623EB2EB324B016B32",
+          "productCode": "{81827260-9686-4EDF-9CEA-D457D0B4129C}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -19643,9 +19808,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.2/netbird_installer_0.85.2_windows_arm64.msi",
-          "sha256": "84939E03A235420CCE4AA404E5ED5057031BC07DF2C6C7132825DBD862D99CFC",
-          "productCode": "{73A9328B-AE36-437A-A0A6-386552B20E42}",
+          "url": "https://github.com/netbirdio/netbird/releases/download/v0.86.1/netbird_installer_0.86.1_windows_arm64.msi",
+          "sha256": "136FC2BB5A314AF5CFD80FC4FEEC84A9E781362F9186ABD273D8D8F79AC06497",
+          "productCode": "{A83CCDE6-6CB3-48E7-9295-886EA6E536C3}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -19917,6 +20082,23 @@
       ]
     },
     {
+      "id": "NijG.BananaConn",
+      "version": "0.7.55",
+      "displayName": "NijG.BananaConn",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/NijG/bananaconn/releases/download/v0.7.55/BananaConn_0.7.55_x64_en-US.msi",
+          "sha256": "B5A234D68DB30B6D7AD85D01C95587248AD15419BFAA8078D8291214C14C5F4C",
+          "productCode": "{D213ABB6-0707-470E-BD93-386D813634A5}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
       "id": "nikolapeja6.WhatSprintIsItWallpaper",
       "version": "1.1.1",
       "displayName": "nikolapeja6.WhatSprintIsItWallpaper",
@@ -19935,15 +20117,15 @@
     },
     {
       "id": "NomanDhoni.BlinkEye",
-      "version": "2.9.3",
+      "version": "2.9.4",
       "displayName": "NomanDhoni.BlinkEye",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/nomandhoni-cs/blink-eye/releases/download/v2.9.3/Blink.Eye_2.9.3_x64_en-US.msi",
-          "sha256": "26142642F9042AD76C2AA66D1114678C7A211D5D0DD1BDCD7F4191E60F9C1D1C",
-          "productCode": "{49043829-348B-4DF2-B368-0185EB5B45A9}",
+          "url": "https://github.com/nomandhoni-cs/blink-eye/releases/download/v2.9.4/Blink.Eye_2.9.4_x64_en-US.msi",
+          "sha256": "938DC415EADA13425B8CE9256E782F13393AD766104252D24DC36A9C66797669",
+          "productCode": "{4C416ABE-5F81-440B-8D9D-721CFF0B80BC}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -20121,15 +20303,15 @@
     },
     {
       "id": "nukeop.nuclear",
-      "version": "1.59.0",
+      "version": "1.59.1",
       "displayName": "nukeop.nuclear",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/nukeop/nuclear/releases/download/player@1.59.0/Nuclear_1.59.0_x64_en-US.msi",
-          "sha256": "0C241F311849831C584A4E12C2AD39733C7B4DA5FF0ADA74CB7EDC5E72F7A37C",
-          "productCode": "{3E4DB827-206C-48F7-8BFA-6EDA824FA9A5}",
+          "url": "https://github.com/nukeop/nuclear/releases/download/player@1.59.1/Nuclear_1.59.1_x64_en-US.msi",
+          "sha256": "1F5836C4C5153B25657358A7138AE3709D38898266EC8CB7C4257576F6A87103",
+          "productCode": "{34FD4A0B-0E5A-4D5A-BCB1-8AA896684EE4}",
           "displayNamePattern": "^Nuclear",
           "publisherPattern": "^nuclearplayer$",
           "silentArgs": []
@@ -20157,6 +20339,23 @@
           "url": "https://github.com/null-dev/firefox-profile-switcher-connector/releases/download/v0.1.1/windows-x86.msi",
           "sha256": "514FE3DA349A2A1467129C605792E777705EB8E6DD998A03C3C51315DD29A0CF",
           "productCode": "{EA8B64C2-C169-4C09-8F18-253C699D7EF3}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
+      "id": "nuncaeslupus.NachoViewer",
+      "version": "0.1.12",
+      "displayName": "nuncaeslupus.NachoViewer",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/nuncaeslupus/nacho-viewer/releases/download/v0.1.12/Nacho.Viewer_0.1.12_x64_en-US.msi",
+          "sha256": "043B6AA718FCEC47B6438E830AB9A93EEFAA90DE970D6E30BCA543048BAEFC21",
+          "productCode": "{2C09129B-A375-457F-A25E-44B58EA83A5F}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -20243,15 +20442,15 @@
     },
     {
       "id": "nyakang.NyaTerm",
-      "version": "2.1.4",
+      "version": "2.1.7",
       "displayName": "nyakang.NyaTerm",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/nyakang/nyaterm/releases/download/v2.1.4/NyaTerm_2.1.4_windows_x64.msi",
-          "sha256": "70EC32D8A0C2752EAE7B533AC8A4074E13BF692A5083F234A7E0CE2B1299CE21",
-          "productCode": "{6CF398F7-1EA1-5F3D-9C9A-9A05D8F25728}",
+          "url": "https://github.com/nyakang/nyaterm/releases/download/v2.1.7/NyaTerm_2.1.7_windows_x64.msi",
+          "sha256": "AEA9152272145A00EB13DF66B52EEDCD4FD164A4624EED484E2C599A56B8841F",
+          "productCode": "{E6CB71EE-AB9A-58C8-9B7F-1E679075625F}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -20259,9 +20458,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/nyakang/nyaterm/releases/download/v2.1.4/NyaTerm_2.1.4_windows_arm64.msi",
-          "sha256": "AD548E7B85219E17A3A5728008B1B7E751721E7CE36E690B4CF248A92F72389B",
-          "productCode": "{92D217E2-22CE-53D8-A5FD-A2FFC199473F}",
+          "url": "https://github.com/nyakang/nyaterm/releases/download/v2.1.7/NyaTerm_2.1.7_windows_arm64.msi",
+          "sha256": "B92B080D3776B5264119DD4486C52994411AF16B09A1545DAA66993E581787F6",
+          "productCode": "{D235976D-F2BB-5A63-8DD7-016BA3C2A803}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -20323,16 +20522,16 @@
       ]
     },
     {
-      "id": "Octelium.Octeliumctl",
-      "version": "0.44.0",
-      "displayName": "Octelium.Octeliumctl",
+      "id": "Octelium.Octelium",
+      "version": "0.55.0",
+      "displayName": "Octelium.Octelium",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/octelium/octelium/releases/download/v0.44.0/octeliumctl-0.44.0-amd64.msi",
-          "sha256": "1C36691B73FD8142245FCB45485CCF7A2FA68EB87AF307DCE46600F9E1419376",
-          "productCode": "{9D452BFC-3E3C-40B9-9501-C263CB7BD3D8}",
+          "url": "https://github.com/octelium/octelium/releases/download/v0.55.0/octelium-0.55.0-amd64.msi",
+          "sha256": "D0B4CC9230499EE4A045998AE8BE3E2CD9BBACFB9396C5BE7EA44FD01193001B",
+          "productCode": "{EFB9FC7D-C608-4533-890B-9071BFCAE8BB}",
           "displayNamePattern": "",
           "publisherPattern": "^Octelium$",
           "silentArgs": []
@@ -20340,9 +20539,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/octelium/octelium/releases/download/v0.44.0/octeliumctl-0.44.0-arm64.msi",
-          "sha256": "B2FCA42369212260090D89D158DB6750CF5D0A22A5A675D9EC6D402F4F6D6794",
-          "productCode": "{903178CE-2820-4D0E-A501-F5AA5867EDD0}",
+          "url": "https://github.com/octelium/octelium/releases/download/v0.55.0/octelium-0.55.0-arm64.msi",
+          "sha256": "4233EB56E3732F825BC27A8FC9D558DCB5948F25DC4A1DD3287D391D31AF16C7",
+          "productCode": "{EDEB2270-9EBD-4E16-A594-F04486A7E5C3}",
           "displayNamePattern": "",
           "publisherPattern": "^Octelium$",
           "silentArgs": []
@@ -20350,16 +20549,16 @@
       ]
     },
     {
-      "id": "Octelium.Octops",
-      "version": "0.44.0",
-      "displayName": "Octelium.Octops",
+      "id": "Octelium.Octeliumctl",
+      "version": "0.55.0",
+      "displayName": "Octelium.Octeliumctl",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/octelium/octelium/releases/download/v0.44.0/octops-0.44.0-amd64.msi",
-          "sha256": "33B4A9F8771AA29847ECF7D066B04A4BE4BEA19AC2834A489E12E3994DD050CD",
-          "productCode": "{2DD51ED4-0BF3-4CD2-8DD2-FDF3271BBBE3}",
+          "url": "https://github.com/octelium/octelium/releases/download/v0.55.0/octeliumctl-0.55.0-amd64.msi",
+          "sha256": "20EC040E5C5F3C4E9F907863BC8C46B7C687A2A556A292402EDCB9DBA6627264",
+          "productCode": "{5B410B73-8E64-481D-A23B-288E77992574}",
           "displayNamePattern": "",
           "publisherPattern": "^Octelium$",
           "silentArgs": []
@@ -20367,9 +20566,63 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/octelium/octelium/releases/download/v0.44.0/octops-0.44.0-arm64.msi",
-          "sha256": "0EE68D04FBFD09C2A5AAE30C47F03537B45AB9F5CCC47979C76B552DED3FDB43",
-          "productCode": "{166A153F-3394-4C8D-B8D2-948640CE66F9}",
+          "url": "https://github.com/octelium/octelium/releases/download/v0.55.0/octeliumctl-0.55.0-arm64.msi",
+          "sha256": "02E0E2D856F4FA46AE40CF59BDF32116026E5E1C701C004A81073CEABBECADF6",
+          "productCode": "{4AA87A4A-4B64-4376-A0C3-95C670C19D25}",
+          "displayNamePattern": "",
+          "publisherPattern": "^Octelium$",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
+      "id": "Octelium.OcteliumDesktop",
+      "version": "0.2.5",
+      "displayName": "Octelium.OcteliumDesktop",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/octelium/octelium-desktop/releases/download/v0.2.5/octelium-desktop-windows-amd64-Octelium.Desktop_0.2.5_x64_en-US.msi",
+          "sha256": "1458B8EAD80859D84B6C8984DC8156B8DD1CFEDFCE923BF566E2D800ED48344F",
+          "productCode": "{371FB972-3FD1-48E8-AC16-EBB1C2AAB6A9}",
+          "displayNamePattern": "",
+          "publisherPattern": "^octelium$",
+          "silentArgs": []
+        },
+        {
+          "architecture": "arm64",
+          "installerType": "wix",
+          "url": "https://github.com/octelium/octelium-desktop/releases/download/v0.2.5/octelium-desktop-windows-arm64-Octelium.Desktop_0.2.5_arm64_en-US.msi",
+          "sha256": "9CA59479498B0BB5BC30A3FC95D13681B2033077338ABFF92479064F952C1EC5",
+          "productCode": "{7736EF2D-958D-409E-91A8-E9E965FE231C}",
+          "displayNamePattern": "",
+          "publisherPattern": "^octelium$",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
+      "id": "Octelium.Octops",
+      "version": "0.55.0",
+      "displayName": "Octelium.Octops",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/octelium/octelium/releases/download/v0.55.0/octops-0.55.0-amd64.msi",
+          "sha256": "6AE597C5CA6383187C480D443E168FD1F5F763F6C17BF8ABB54067855395BCF9",
+          "productCode": "{A407224D-D42F-4273-8446-A7C91F968AAC}",
+          "displayNamePattern": "",
+          "publisherPattern": "^Octelium$",
+          "silentArgs": []
+        },
+        {
+          "architecture": "arm64",
+          "installerType": "wix",
+          "url": "https://github.com/octelium/octelium/releases/download/v0.55.0/octops-0.55.0-arm64.msi",
+          "sha256": "70CA97DCCDD745F1283A09AA05E4D7062F3CE4DE7CCF693FFFD95AB46035851C",
+          "productCode": "{BEA09C93-9D30-4F55-B35E-70FC1253E5B4}",
           "displayNamePattern": "",
           "publisherPattern": "^Octelium$",
           "silentArgs": []
@@ -20595,15 +20848,42 @@
     },
     {
       "id": "OkuFlow.OkuFlow",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "displayName": "OkuFlow.OkuFlow",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/Cem-Kaya/okuflow-public/releases/download/v0.4.2/OkuFlow-0.4.2-x64.msi",
-          "sha256": "27ED0E30C0D856193300FDC4BC14FFA5CC0DC4C57ADFEE4A735D515AB4C71822",
-          "productCode": "{608F9A80-0EE6-816E-8573-F1B121A30737}",
+          "url": "https://github.com/Cem-Kaya/okuflow-public/releases/download/v0.4.3/OkuFlow-0.4.3-x64.msi",
+          "sha256": "CB77ABD2E837F4DF72B66E96194E5A110D314FC43B949DAD44FF1B29F33BF1D3",
+          "productCode": "{3BB74020-3582-8603-8857-00F9C849CA65}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
+      "id": "OkuFlow.OkuRead",
+      "version": "0.2.38",
+      "displayName": "OkuFlow.OkuRead",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/Cem-Kaya/oku_read_public/releases/download/v0.2.38/OkuRead-0.2.38-x64.msi",
+          "sha256": "560A1A22093326096AA41CEC0B603388FECB7F43E1C30B8E0FBB6F78A6C59EDE",
+          "productCode": "{01F63C4A-08D1-4EA8-BC7D-5E1AF3F6C671}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        },
+        {
+          "architecture": "arm64",
+          "installerType": "wix",
+          "url": "https://github.com/Cem-Kaya/oku_read_public/releases/download/v0.2.38/OkuRead-0.2.38-arm64.msi",
+          "sha256": "1CCA157E5C51E38F427A06DBB18CBEE791A85381F0AD67A767E37D8B42BED111",
+          "productCode": "{027A79D3-3D21-499E-BA98-CF6840F1472C}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -21361,15 +21641,15 @@
     },
     {
       "id": "OpenGeos.RustGIS",
-      "version": "0.5.0",
+      "version": "0.13.0",
       "displayName": "OpenGeos.RustGIS",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/opengeos/RustGIS/releases/download/v0.5.0/RustGIS-0.5.0-windows-x86_64.msi",
-          "sha256": "FBE650DD78851FFF686397A9DE3AA0938A9F9844AB7BCD13F573558DC3015504",
-          "productCode": "{5566B7EF-62AE-4269-A788-35FA5EF274C2}",
+          "url": "https://github.com/opengeos/RustGIS/releases/download/v0.13.0/RustGIS-0.13.0-windows-x86_64.msi",
+          "sha256": "E8049AC1F24D281A7C4BCDF62B0936F266005D0526EC605B39E8FF9621C63372",
+          "productCode": "{30FA19D5-05C6-4FB0-9659-04ADA1F49829}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -22110,15 +22390,15 @@
     },
     {
       "id": "OpenPencil.OpenPencil",
-      "version": "0.18.0",
+      "version": "0.19.0",
       "displayName": "OpenPencil.OpenPencil",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/open-pencil/open-pencil/releases/download/v0.18.0/OpenPencil_0.18.0_x64_en-US.msi",
-          "sha256": "B5E8532B4E98358036E82BC5AE6DF698632E0853EC817DB3C4DAE55F781E977F",
-          "productCode": "{8C6D7528-6F77-4E7A-A6CC-869606BBE809}",
+          "url": "https://github.com/open-pencil/open-pencil/releases/download/v0.19.0/OpenPencil_0.19.0_x64_en-US.msi",
+          "sha256": "F71737C054F585DFB56AF20385919F470E1A11798C26650B7D1C9D8A488913E6",
+          "productCode": "{934B4959-E819-44B4-BC7E-D9A14E85FD5B}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -22126,9 +22406,26 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/open-pencil/open-pencil/releases/download/v0.18.0/OpenPencil_0.18.0_arm64_en-US.msi",
-          "sha256": "F6545D17BBDE6F6C357838CA452944B250FE5DE645363DADD0C20AB98C483144",
-          "productCode": "{2A43AF5C-0AA5-4FFC-BA52-89A50014413F}",
+          "url": "https://github.com/open-pencil/open-pencil/releases/download/v0.19.0/OpenPencil_0.19.0_arm64_en-US.msi",
+          "sha256": "36C227036CB800B20022E73094D733239D438C099F2F3D3B6111B7F9DE1C3318",
+          "productCode": "{F5DC1CA8-C267-4CAF-A215-9D65C1A14BAB}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
+      "id": "OpenPolicyContainers.Policy",
+      "version": "0.4.7",
+      "displayName": "OpenPolicyContainers.Policy",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/opcr-io/policy/releases/download/v0.4.7/policy_windows_amd64.msi",
+          "sha256": "DE8FD11C297B8DB904031E115413C2768B1A0F50D00E08F25058EB47DF2DE4C7",
+          "productCode": "{8AD5E0F5-0817-451A-9CC5-0DED50CFC311}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -22685,15 +22982,15 @@
     },
     {
       "id": "pbek.QOwnNotes",
-      "version": "26.12.10",
+      "version": "26.12.11",
       "displayName": "pbek.QOwnNotes",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.10/QOwnNotes.msi",
-          "sha256": "2E2CD6AD84C159D357E1FC24D77176B5AC4E8B51961535AF180818D93F8D6BDF",
-          "productCode": "{6AF1CA8B-FB24-4486-8BC6-B3F0352B6D64}",
+          "url": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.11/QOwnNotes.msi",
+          "sha256": "18905B1CFC42413756C132314E74C249565FA68F6C1E2BB294CDC1E64EBC10F5",
+          "productCode": "{D758033E-1782-4DA1-A188-E1006CEC5932}",
           "displayNamePattern": "",
           "publisherPattern": "^Patrizio\\ Bekerle$",
           "silentArgs": []
@@ -23070,15 +23367,15 @@
     },
     {
       "id": "poco-ai.Agentero",
-      "version": "0.20.5",
+      "version": "0.21.0",
       "displayName": "poco-ai.Agentero",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/poco-ai/Agentero/releases/download/v0.20.5/Agentero_0.20.5_x64_en-US.msi",
-          "sha256": "F079217B7C13B522F8DC979853D5A85AA54323AAECAAD782CAF162816D43C1C7",
-          "productCode": "{821559CB-40D2-441C-AA6A-982ECC5EF774}",
+          "url": "https://github.com/poco-ai/Agentero/releases/download/v0.21.0/Agentero_0.21.0_x64_en-US.msi",
+          "sha256": "3A5A87E1C31FE985F9AFF7D4BBFFA0AE1EBC7E46D617AB220DF75261800D0EF7",
+          "productCode": "{60557692-D2CA-44A7-8E3A-DCCE346B1B94}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -23114,15 +23411,15 @@
     },
     {
       "id": "PointPlanck.FileBot",
-      "version": "5.3.0",
+      "version": "5.3.1",
       "displayName": "PointPlanck.FileBot",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://get.filebot.net/filebot/FileBot_5.3.0/FileBot_5.3.0_x64.msi",
-          "sha256": "E2DE3D0B2C8A17908AE1BD3BF8F3B5026AD2868C0216A5DF83B54189F71CD065",
-          "productCode": "{C521F72C-3BAA-4FD1-AE71-E6B90BEB5CE4}",
+          "url": "https://get.filebot.net/filebot/FileBot_5.3.1/FileBot_5.3.1_x64.msi",
+          "sha256": "1D9473A22A36AA14AA33E9519675BB58C0BAADAC0C511AD847C2239D86982C1D",
+          "productCode": "{1E1A745C-4400-43AE-AAC1-2345F9102E8F}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -23130,9 +23427,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://get.filebot.net/filebot/FileBot_5.3.0/FileBot_5.3.0_arm64.msi",
-          "sha256": "6049E11102C807529682F66BB4E67185EFA568EDCB29872DEC7D9E65FBA28C00",
-          "productCode": "{C3B14657-75B9-4F0F-98B1-0C7ECCC76CB3}",
+          "url": "https://get.filebot.net/filebot/FileBot_5.3.1/FileBot_5.3.1_arm64.msi",
+          "sha256": "FC61B13F4AE98FF4EB55234C52FC65687BB21980DF2C880A5252567A153A1EB8",
+          "productCode": "{63265F94-5700-4AE3-87DA-6132929939DC}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -23533,15 +23830,15 @@
     },
     {
       "id": "ptrinh.VietTelex",
-      "version": "1.3.51",
+      "version": "2.0.6",
       "displayName": "ptrinh.VietTelex",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/ptrinh/viettelex/releases/download/windows-v1.3.51/VietTelex-1.3.51-x64.msi",
-          "sha256": "5D99BE3C4DE5F16607C1F99D0F98FCA7E95ACE146CD7F999F08192622BA709DF",
-          "productCode": "{8AA996FB-9F1C-4A02-BBEC-703B435909C7}",
+          "url": "https://github.com/ptrinh/viettelex/releases/download/windows-v2.0.6/VietTelex-2.0.6-x64.msi",
+          "sha256": "38F211BA4A04905EF8DC300E315F143BAC0CB604AF9D3018AAADC2E8525A0BFC",
+          "productCode": "{F17864F3-7C14-4F79-ADF5-88B547D79283}",
           "displayNamePattern": "^VietTelex",
           "publisherPattern": "^VietTelex$",
           "silentArgs": []
@@ -23549,9 +23846,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/ptrinh/viettelex/releases/download/windows-v1.3.51/VietTelex-1.3.51-arm64.msi",
-          "sha256": "ACAE495291A0D7EA12E6E76A89F4B54917AB8AFA2B917F696F5C928DC24CF589",
-          "productCode": "{E1B9D769-A52A-4920-A9AC-1927C080D633}",
+          "url": "https://github.com/ptrinh/viettelex/releases/download/windows-v2.0.6/VietTelex-2.0.6-arm64.msi",
+          "sha256": "37769E3E28073D6EDC5B713F3791638CD75C9817D72C650A0E796210FDA86C41",
+          "productCode": "{567F4A18-B1C9-4560-A370-3F5FC68CA2F4}",
           "displayNamePattern": "^VietTelex",
           "publisherPattern": "^VietTelex$",
           "silentArgs": []
@@ -23587,15 +23884,15 @@
     },
     {
       "id": "PTRTECH.UVtools",
-      "version": "7.2.3",
+      "version": "7.2.4",
       "displayName": "PTRTECH.UVtools",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/sn4k3/UVtools/releases/download/v7.2.3/UVtools_win-x64_v7.2.3.msi",
-          "sha256": "A157E5BAAF8AACFDA674846ABCF69930AA1A9F8C595BA32A49E8B5EFFAB81237",
-          "productCode": "{839F5A0B-2683-46EE-B17D-8745654ABD82}",
+          "url": "https://github.com/sn4k3/UVtools/releases/download/v7.2.4/UVtools_win-x64_v7.2.4.msi",
+          "sha256": "5986339AC8203C3833E8B3C6C2315A734DADE696305644837F7F84E3E148E2E7",
+          "productCode": "{C9C9CC02-C67E-479C-A0BB-A7777B7DE719}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -23603,9 +23900,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/sn4k3/UVtools/releases/download/v7.2.3/UVtools_win-arm64_v7.2.3.msi",
-          "sha256": "19CD01D65FF5016602AE2D8B904166202C4D0C3D5119CD7736235C810D7A00A9",
-          "productCode": "{73E16A32-109B-4CF8-A489-7CB5010C24FD}",
+          "url": "https://github.com/sn4k3/UVtools/releases/download/v7.2.4/UVtools_win-arm64_v7.2.4.msi",
+          "sha256": "6DCCCBCCDD37F953E514461951994A4BA046798E952488F38C77294427891B53",
+          "productCode": "{3DE7AD71-09A6-4AA0-9E67-82810E8EAAED}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -23631,15 +23928,15 @@
     },
     {
       "id": "Pulumi.Pulumi",
-      "version": "3.282.0",
+      "version": "3.283.0",
       "displayName": "Pulumi.Pulumi",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/pulumi/pulumi-winget/releases/download/v3.282.0/pulumi-3.282.0-windows-x64.msi",
-          "sha256": "FBEB1CDF999B49080031AE5BDFD52F5D2B3589DD91D832F865B36128AE260112",
-          "productCode": "{E4B4EC69-7602-4FE0-B8C8-FB4C5101148A}",
+          "url": "https://github.com/pulumi/pulumi-winget/releases/download/v3.283.0/pulumi-3.283.0-windows-x64.msi",
+          "sha256": "C3D6FBB724CC976C016A1B164AD92927136B10666C63FA77168D4033ED76CA6D",
+          "productCode": "{E85E7571-D66B-4C1A-9FBE-EE0821AF7CB2}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -23647,9 +23944,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/pulumi/pulumi-winget/releases/download/v3.282.0/pulumi-3.282.0-windows-arm64.msi",
-          "sha256": "EF8D227E7DF62F8E13F53C0086B55519C497589F02DBBC588614575A89D9CD9B",
-          "productCode": "{383217FF-F159-46A4-A9E3-3273BF78415E}",
+          "url": "https://github.com/pulumi/pulumi-winget/releases/download/v3.283.0/pulumi-3.283.0-windows-arm64.msi",
+          "sha256": "15CD0852548F46C06B4F91870B75B6956FFA90BD0D23CB14F91025C981F93F4A",
+          "productCode": "{A575E2EC-889A-405D-8815-5ABEE50CBEBF}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -23972,15 +24269,15 @@
     },
     {
       "id": "QGIS.QField",
-      "version": "4.4.1",
+      "version": "4.4.2",
       "displayName": "QGIS.QField",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/opengisch/QField/releases/download/v4.4.1/qfield-v4.4.1-windows-x64.msi",
-          "sha256": "40B78C8ECDF8969FF9DA94E02D7ED3A5B269D5E63F867802CEA4E9E47DE633A9",
-          "productCode": "{44E7CCD8-16E8-4C6A-BDA4-FAC71D30B483}",
+          "url": "https://github.com/opengisch/QField/releases/download/v4.4.2/qfield-v4.4.2-windows-x64.msi",
+          "sha256": "84D3FCFD98C3BD5A9DD92EB7AC500D633ADEF5344ED2726F67E339DD474CC2AA",
+          "productCode": "{F4203531-94E1-4024-AB02-EA11ABEF4BA9}",
           "displayNamePattern": "",
           "publisherPattern": "^OPENGIS\\.ch$",
           "silentArgs": []
@@ -23988,9 +24285,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/opengisch/QField/releases/download/v4.4.1/qfield-v4.4.1-windows-arm64.msi",
-          "sha256": "B975E1374B6BE9490FF98B04B7E67BE65E34AA893B455B6568EEA66C06FF7635",
-          "productCode": "{53C2BCE4-B5CF-4524-AAF4-07D625D912AB}",
+          "url": "https://github.com/opengisch/QField/releases/download/v4.4.2/qfield-v4.4.2-windows-arm64.msi",
+          "sha256": "D8B24D88759A3A32D282DEE1D76D0B2C47A8D5BB2115B306F9F7FB91BD8A26AB",
+          "productCode": "{D8DB5E9B-BF42-4D48-A41E-8888AEDF5AAB}",
           "displayNamePattern": "",
           "publisherPattern": "^OPENGIS\\.ch$",
           "silentArgs": []
@@ -24195,26 +24492,26 @@
     },
     {
       "id": "RandyHollines.Objeck",
-      "version": "2026.9.0",
+      "version": "2026.12.0",
       "displayName": "RandyHollines.Objeck",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/objeck/objeck-lang/releases/download/v2026.9.0/objeck-windows-x64_2026.9.0.msi",
-          "sha256": "C75BF4366D440777075FF4EAE245163496C72AEED54217373A8CEED2B13698C9",
-          "productCode": "{4C7EEC11-6081-428A-99CE-CE0598F189AF}",
-          "displayNamePattern": "",
+          "url": "https://github.com/objeck/objeck-lang/releases/download/v2026.12.0/objeck-windows-x64_2026.12.0.msi",
+          "sha256": "074DBD29765BBBA083821C10F77E1BB3F3B8BD9A4CF256B3C229C9FBC93B82A9",
+          "productCode": "{9AC312DC-C021-42E7-BD12-E352596108BE}",
+          "displayNamePattern": "^Objeck\\ 2026\\.12\\.0",
           "publisherPattern": "",
           "silentArgs": []
         },
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/objeck/objeck-lang/releases/download/v2026.9.0/objeck-windows-arm64_2026.9.0.msi",
-          "sha256": "AB6D854F0D91FF65FD81033C6A93768DDD187CD34AABA80A476E04179A8316F4",
-          "productCode": "{DB8ED42C-9524-4626-8EE1-7810929F050E}",
-          "displayNamePattern": "",
+          "url": "https://github.com/objeck/objeck-lang/releases/download/v2026.12.0/objeck-windows-arm64_2026.12.0.msi",
+          "sha256": "CCD2C85B7E96F548EA7DA5DEEE6FDCCD196172364A20CF772ADDF67EE9393BE0",
+          "productCode": "{BB5F9570-0251-491B-9FAB-A7E70E4A43BF}",
+          "displayNamePattern": "^Objeck\\ 2026\\.12\\.0",
           "publisherPattern": "",
           "silentArgs": []
         }
@@ -24266,15 +24563,15 @@
     },
     {
       "id": "RaptorTwentyOne.Anabolic",
-      "version": "0.8.5",
+      "version": "0.9.0",
       "displayName": "RaptorTwentyOne.Anabolic",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/RaptorTwentyOne/Anabolic/releases/download/v0.8.5/anabolic-v0.8.5-windows-x64.msi",
-          "sha256": "BD21A2FA5FB01195747D9750C4596D91C93563151D21503BFA8F9D5B038D74DD",
-          "productCode": "{CC9504F7-9B27-40C6-B6C0-B71C0B502F5C}",
+          "url": "https://github.com/RaptorTwentyOne/Anabolic/releases/download/v0.9.0/anabolic-v0.9.0-windows-x64.msi",
+          "sha256": "FF4F5273C1CB97C87578B9EFE935F3B4D4D329E4CED390D1407CB7BBDEC4FAD0",
+          "productCode": "{A76EDCD5-FF71-4464-B246-D502E701589A}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -24397,33 +24694,6 @@
           "url": "https://github.com/Recol/DLSS-Updater/releases/download/V5.3.0/DLSS.Updater.5.3.0.msi",
           "sha256": "AFEC4A3A5B9F7CEC8C5EF73F5F6B770378394931026AAC37C626D21B5304439F",
           "productCode": "{2D8A4BF6-7FF0-4B2C-8364-7093EAA3EFB5}",
-          "displayNamePattern": "",
-          "publisherPattern": "",
-          "silentArgs": []
-        }
-      ]
-    },
-    {
-      "id": "Recoupler.AudioBookConverter",
-      "version": "6.2.10",
-      "displayName": "Recoupler.AudioBookConverter",
-      "installers": [
-        {
-          "architecture": "x64",
-          "installerType": "wix",
-          "url": "https://github.com/yermak/AudioBookConverter/releases/download/version_6.2.10/AudioBookConverter-All-Users-6.2.10.msi",
-          "sha256": "ADF36241F1DD4D2193832C69B516C1D84BFFA89634D949E17B1DF469BEF28A47",
-          "productCode": "{E4D7B232-D13D-30E2-9716-60FB96CE1382}",
-          "displayNamePattern": "",
-          "publisherPattern": "",
-          "silentArgs": []
-        },
-        {
-          "architecture": "x64",
-          "installerType": "wix",
-          "url": "https://github.com/yermak/AudioBookConverter/releases/download/version_6.2.10/AudioBookConverter-Single-User-6.2.10.msi",
-          "sha256": "A172CD4BB6778A23DB0E68F11CFF9CF61373C896F4B98AC30201DB6EA19C1F3A",
-          "productCode": "{E4D7B232-D13D-30E2-9716-60FB96CE1382}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -24791,15 +25061,15 @@
     },
     {
       "id": "RoosteSSH.RoosteSSH",
-      "version": "0.5.1",
+      "version": "0.7.0",
       "displayName": "RoosteSSH.RoosteSSH",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/rooste-ssh/rooste-ssh/releases/download/v0.5.1/rooste-ssh-0.5.1-x64.msi",
-          "sha256": "C08A40008731E040C25FE5F357032CB8E785FD2BAB87D73FD1265EEE2E0F3F7C",
-          "productCode": "{AECEEC95-643A-4A74-9D99-959450F6E697}",
+          "url": "https://github.com/rooste-ssh/rooste-ssh/releases/download/v0.7.0/rooste-ssh-0.7.0-x64.msi",
+          "sha256": "018AA6187E8E7CC5FE4AC35F4EA1703917CB36C2EDD134A2872657DEBCA646BA",
+          "productCode": "{B45AD9A5-7D9E-47B3-AE6C-3884B319AF06}",
           "displayNamePattern": "^Rooste\\ SSH",
           "publisherPattern": "^Martin\\ Vooremäe$",
           "silentArgs": []
@@ -24842,15 +25112,15 @@
     },
     {
       "id": "Rustlang.Rust.GNU.LLVM",
-      "version": "1.100.1",
+      "version": "1.101.0",
       "displayName": "Rustlang.Rust.GNU.LLVM",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://static.rust-lang.org/dist/rust-1.100.1-x86_64-pc-windows-gnullvm.msi",
-          "sha256": "2A4A0A41AEA780A007E09807198DCD80DC664D2AC978DB78815DE47AC730114E",
-          "productCode": "{951296DF-E660-4EC6-83DF-A9139B927DE6}",
+          "url": "https://static.rust-lang.org/dist/rust-1.101.0-x86_64-pc-windows-gnullvm.msi",
+          "sha256": "290A2E78DD836621AD771B238C64163940DF94093D43EBCE970FDEB601BEEC1B",
+          "productCode": "{296C87BC-9ABA-4A0E-9700-4E1A4490A41B}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -24858,9 +25128,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://static.rust-lang.org/dist/rust-1.100.1-aarch64-pc-windows-gnullvm.msi",
-          "sha256": "D6039DD2415142050D6B3B2FBECD189A6F4066CD106FE8B89C6C52B5122B6DB3",
-          "productCode": "{4FD02AB0-8068-4998-AF56-5C88BD030569}",
+          "url": "https://static.rust-lang.org/dist/rust-1.101.0-aarch64-pc-windows-gnullvm.msi",
+          "sha256": "6377EAABCE4209AF16BB2A8DC11FFB220BAA0F83AB8E90E0560356E20AE25F4F",
+          "productCode": "{AEF5BCDA-4BF2-4045-B3B1-E1D7FEEEF748}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -24869,15 +25139,15 @@
     },
     {
       "id": "Rustlang.Rust.MSVC",
-      "version": "1.100.1",
+      "version": "1.101.0",
       "displayName": "Rustlang.Rust.MSVC",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://static.rust-lang.org/dist/rust-1.100.1-x86_64-pc-windows-msvc.msi",
-          "sha256": "0470355C6C0C6A557097866E1A2756DC155D442048EAE60732B3CD4B55BFB197",
-          "productCode": "{E00AB8C2-801E-4751-8AA3-69DDD64DF735}",
+          "url": "https://static.rust-lang.org/dist/rust-1.101.0-x86_64-pc-windows-msvc.msi",
+          "sha256": "6F79F97182DADF47AB3A17759853BBE45FBFF6225A82156F99A645115275DA92",
+          "productCode": "{85CEA581-8E8E-4DDF-ACAA-2D8D4723166B}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -24885,9 +25155,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://static.rust-lang.org/dist/rust-1.100.1-aarch64-pc-windows-msvc.msi",
-          "sha256": "7AEC952131EC82F2C5DD2B16F1127375878FC4C8134F551310B1712DE6C1E562",
-          "productCode": "{2AEDC7FD-E03A-4311-84DB-3E03ECE0ADC8}",
+          "url": "https://static.rust-lang.org/dist/rust-1.101.0-aarch64-pc-windows-msvc.msi",
+          "sha256": "7B9A2FA213495AA431C7CD9787D265FD229402D22A273570A3B075ABE7E5BE66",
+          "productCode": "{ACE17446-4739-493A-B730-3D1745B977E8}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -24947,15 +25217,15 @@
     },
     {
       "id": "SailPoint.SailPointCLI",
-      "version": "2.8.0",
+      "version": "2.8.2",
       "displayName": "SailPoint.SailPointCLI",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/sailpoint-oss/sailpoint-cli/releases/download/2.8.0/sail_2.8.0_windows_amd64.msi",
-          "sha256": "13613968C017C749A7CE746322D85C98FF920845D893F55B90C59A90B735EB90",
-          "productCode": "{44205AF1-43F8-4724-BB64-CC977235011E}",
+          "url": "https://github.com/sailpoint-oss/sailpoint-cli/releases/download/2.8.2/sail_2.8.2_windows_amd64.msi",
+          "sha256": "3B8648FFE3536066CB91715D2DBC6EE2B8EC7AB16C525BFDCEFA2BF7B564464E",
+          "productCode": "{8F76E373-B983-45A7-9D7E-5DB5319E3648}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -24964,15 +25234,15 @@
     },
     {
       "id": "SaltStack.SaltMinion",
-      "version": "3008.6",
+      "version": "3008.7",
       "displayName": "SaltStack.SaltMinion",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://packages.broadcom.com/artifactory/saltproject-generic/windows/3008.6/Salt-Minion-3008.6-Py3-AMD64.msi",
-          "sha256": "DC7B03EC501F065CA0B74CD277D0904A1CB81AA27FFA79CC58C75AEAC3C0EEE2",
-          "productCode": "{E8AE8722-01D7-427F-9FE1-95FF06E46F06}",
+          "url": "https://packages.broadcom.com/artifactory/saltproject-generic/windows/3008.7/Salt-Minion-3008.7-Py3-AMD64.msi",
+          "sha256": "F10920C0EE7189D15166F6393CB0D27595A8FE317028D4847472751A5DBB4D7B",
+          "productCode": "{F390CCCF-5F60-41E6-86B1-C8FEC941857B}",
           "displayNamePattern": "",
           "publisherPattern": "^Salt\\ Project$",
           "silentArgs": []
@@ -25042,15 +25312,15 @@
     },
     {
       "id": "Sangoma.SangomaPhone",
-      "version": "4.2.0",
+      "version": "4.4.0",
       "displayName": "Sangoma.SangomaPhone",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/sangoma/desktop-softphone/releases/download/v4.2.0/Sangoma-Phone-4.2.0-win-x64.msi",
-          "sha256": "23D6D1BD0FAF3CAACB7FABDB821F6908F351596BFAA512D8B882A1119822EF0C",
-          "productCode": "{B59EC3A2-7539-414B-B10F-0FAA06F3A1D2}",
+          "url": "https://github.com/sangoma/desktop-softphone/releases/download/v4.4.0/Sangoma-Phone-4.4.0-win-x64.msi",
+          "sha256": "3A38E4DEC376976C3EC6457745F9F35B8535CDBE8EFE1E203F0E3AD070B27EE7",
+          "productCode": "{43862D56-3824-4D0C-8227-7492E43595D2}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -25310,15 +25580,15 @@
     },
     {
       "id": "ScrambleTools.prev",
-      "version": "2.4.1",
+      "version": "2.6.0",
       "displayName": "ScrambleTools.prev",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/scrambletoolsllc/prev/releases/download/v2.4.1/prev-2.4.1-x64.msi",
-          "sha256": "EC88CE67F9517E67A4A69FF95E2E26A46DF07FA9ED8D100CCAF9026618C0CD38",
-          "productCode": "{E791BA2D-4EBD-45B5-B5E6-93E3DAC13656}",
+          "url": "https://github.com/scrambletools/prev/releases/download/v2.6.0/prev-2.6.0-x64.msi",
+          "sha256": "15B7EB695E3D81915D005725E1ADAA4060C4F41B7254FD5DBF4D9B51A3062435",
+          "productCode": "{96E09ADA-29E9-4701-8C68-08B41628DDD7}",
           "displayNamePattern": "",
           "publisherPattern": "^Scramble\\ Tools$",
           "silentArgs": []
@@ -25326,9 +25596,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/scrambletoolsllc/prev/releases/download/v2.4.1/prev-2.4.1-arm64.msi",
-          "sha256": "C3CA73E6D9F65B8415411F0692DDD707DFEB6007A2532131D994841E8C73443D",
-          "productCode": "{2E0630EF-AFC7-40E1-B779-7AF7D40A9A3C}",
+          "url": "https://github.com/scrambletools/prev/releases/download/v2.6.0/prev-2.6.0-arm64.msi",
+          "sha256": "FDA124883DA640B4F4383EF480B5C39E6FF56756ADC282BDE9CA2112575EC2ED",
+          "productCode": "{49072BFF-F4A6-4D26-8AF5-4C450B9CFF58}",
           "displayNamePattern": "",
           "publisherPattern": "^Scramble\\ Tools$",
           "silentArgs": []
@@ -25364,15 +25634,15 @@
     },
     {
       "id": "ScryerMedia.Scryer",
-      "version": "0.23.3",
+      "version": "0.24.0",
       "displayName": "ScryerMedia.Scryer",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://github.com/scryer-media/scryer/releases/download/scryer-v0.23.3/scryer-windows-x86_64-winget.msi",
-          "sha256": "AD33592D0409443DE3C15AB343B67A074C59168CA826A1AC53AB0FA7FDDC3B71",
-          "productCode": "{45FEA901-BEAB-4947-9CD7-ACEF51A1D780}",
+          "url": "https://github.com/scryer-media/scryer/releases/download/scryer-v0.24.0/scryer-windows-x86_64-winget.msi",
+          "sha256": "A381D0F0271A73EFAE21B38ADB8B04847ECC0D5897BB16411A70365BBDFD7EB3",
+          "productCode": "{7C45C4E8-D0B1-472D-A629-CC0CFC584BD5}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -25380,9 +25650,9 @@
         {
           "architecture": "arm64",
           "installerType": "msi",
-          "url": "https://github.com/scryer-media/scryer/releases/download/scryer-v0.23.3/scryer-windows-arm64-winget.msi",
-          "sha256": "DEC40558CEF63329B020394778025AC179F6ED328DEEA1753EAD5360B0E8D9A2",
-          "productCode": "{CFD52DD7-1211-481B-BD22-E31674113B74}",
+          "url": "https://github.com/scryer-media/scryer/releases/download/scryer-v0.24.0/scryer-windows-arm64-winget.msi",
+          "sha256": "0B4CA1DAD62610B4CEA2DADC877BE974767A01420F3250731F62442F1A7788F5",
+          "productCode": "{707E1440-CE6B-414C-871C-253E83A1FAE0}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -25418,15 +25688,15 @@
     },
     {
       "id": "sdcxb.Codem",
-      "version": "1.18.29",
+      "version": "1.18.35",
       "displayName": "sdcxb.Codem",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/sdcxb/codem/releases/download/v1.18.29/Codem_1.18.29_x64_en-US.msi",
-          "sha256": "0A51DE38AEB72B8EDE0AB3A86DF66C9D07F28C64BD4F84BF6FA2F2B7ACBE9B74",
-          "productCode": "{6C3AEDE0-D17D-4E86-9B1B-DF12B8606553}",
+          "url": "https://github.com/sdcxb/codem/releases/download/v1.18.35/Codem_1.18.35_x64_en-US.msi",
+          "sha256": "7676AD5D4C00E21DBD2AB6C0BB726DA58AB27B849C09C927B2C15456F5D30CFA",
+          "productCode": "{A40BFC97-6004-444E-8AAC-A6E1EBB91C96}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -25462,25 +25732,15 @@
     },
     {
       "id": "Serverdata.ElevateTeamsDesktopPlugin",
-      "version": "1.0.401",
+      "version": "1.1.8",
       "displayName": "Serverdata.ElevateTeamsDesktopPlugin",
       "installers": [
-        {
-          "architecture": "x86",
-          "installerType": "wix",
-          "url": "https://cp.serverdata.net/voice/pbx/TeamsWidgetReleases/Default/Latest-Win/elevate-teams-desktop-plugin-ia32.msi",
-          "sha256": "9DB318933C6C4F5E2E7FCEC1999A1EE7D483F5445924F888FD6CF1DB281B88FF",
-          "productCode": "{C4D908E0-72A7-4DD4-A72B-D79D38E72F4C}",
-          "displayNamePattern": "",
-          "publisherPattern": "",
-          "silentArgs": []
-        },
         {
           "architecture": "x64",
           "installerType": "wix",
           "url": "https://cp.serverdata.net/voice/pbx/TeamsWidgetReleases/Default/Latest-Win/elevate-teams-desktop-plugin-x64.msi",
-          "sha256": "42DA6A63D7F50647903CCEB786C8BA87B9C02A8B4055B9949A72D92FFA711026",
-          "productCode": "{2687B1E5-27D3-4F1B-9513-629DFC1385D7}",
+          "sha256": "525E57A0205D0AAB3B0E17133EBD1CB93D6201D91A737FE00B25253E80BB06E9",
+          "productCode": "{5DC7A161-2546-415C-B9FC-6B2C1139BEFB}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -25489,25 +25749,15 @@
     },
     {
       "id": "Serverdata.ElevateUC",
-      "version": "2.34.121",
+      "version": "2.35.27",
       "displayName": "Serverdata.ElevateUC",
       "installers": [
-        {
-          "architecture": "x86",
-          "installerType": "wix",
-          "url": "https://cp.serverdata.net/voice/pbx/softphonereleases/default/latest-win/elevate-uc-ia32.msi",
-          "sha256": "E0EA3ABD696546BE0239DFF5E7C26BF1433F575F615EF786A80CBE1A5B8D5B50",
-          "productCode": "{251B6785-CE61-47CF-A7AE-8B0337AF979C}",
-          "displayNamePattern": "",
-          "publisherPattern": "",
-          "silentArgs": []
-        },
         {
           "architecture": "x64",
           "installerType": "wix",
           "url": "https://cp.serverdata.net/voice/pbx/softphonereleases/default/latest-win/elevate-uc-x64.msi",
-          "sha256": "253EEF99F7C680CF3795458A474010472CFA3C411E9F1C6470807B4FD5EAB360",
-          "productCode": "{A87067C7-21E3-4C75-909A-2C707CA03C95}",
+          "sha256": "59504236BCD0DD2193267BC27A7BE6D586AF61076E0E3E77B16096368759FE6D",
+          "productCode": "{A3021CE9-B0F0-4E9E-937F-F55385AF0ED6}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -25898,25 +26148,25 @@
     },
     {
       "id": "SmoothCSV.SmoothCSV",
-      "version": "3.25.1",
+      "version": "3.27.2",
       "displayName": "SmoothCSV.SmoothCSV",
       "installers": [
         {
           "architecture": "x64",
-          "installerType": "msi",
-          "url": "https://github.com/kohii/smoothcsv3/releases/download/v3.25.1/SmoothCSV_3.25.1_x64_en-US.msi",
-          "sha256": "94479B47BA6E0F3655BDBDDAA5FEFEEB42496F770B3D24B01C25A445ACF45E93",
-          "productCode": "{98EDD55C-B1D9-4CD8-B818-FB448492F578}",
+          "installerType": "wix",
+          "url": "https://github.com/kohii/smoothcsv3/releases/download/v3.27.2/SmoothCSV_3.27.2_x64_en-US.msi",
+          "sha256": "DD22F5A5ABCB9755C623091E0589C6BBFD8B97BB8589D1B53350D3620256301A",
+          "productCode": "{681A7372-6D3B-4AAD-8F85-03D45A03C896}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
         },
         {
           "architecture": "arm64",
-          "installerType": "msi",
-          "url": "https://github.com/kohii/smoothcsv3/releases/download/v3.25.1/SmoothCSV_3.25.1_arm64_en-US.msi",
-          "sha256": "BBF6946ECA6DA3A8D892D57279FDCF276745966E745FB70BBE717E59F9C84F3D",
-          "productCode": "{21D37447-5DD4-4471-BBF8-11F7659FA325}",
+          "installerType": "wix",
+          "url": "https://github.com/kohii/smoothcsv3/releases/download/v3.27.2/SmoothCSV_3.27.2_arm64_en-US.msi",
+          "sha256": "48D0828B6B5379669DB6818191BB1991D6B3DC33083967C090CD771F563BE0DC",
+          "productCode": "{664877BD-33D2-4E6A-93BC-8E51B5D421F8}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -26289,15 +26539,15 @@
     },
     {
       "id": "Softros.NetworkTimeSystem.Client",
-      "version": "3.0.2",
+      "version": "3.1",
       "displayName": "Softros.NetworkTimeSystem.Client",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "msi",
           "url": "https://download.softros.com/nts/NTS-Client-Setup-x32.msi",
-          "sha256": "D392FBE43A5EA3F9CB4928E7FD0BB1425EDC56B2335080D1866BA2B55AC0CD6E",
-          "productCode": "{08F9B5FA-B50A-4D33-9F58-C1FBE8F5FB9C}",
+          "sha256": "797B1443758AB6E13570A0D09EF412F52789D4CD04AE7C9DD830308B4A03668F",
+          "productCode": "{47F3060D-2938-4661-BF8A-FB56C58DA340}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -26306,8 +26556,8 @@
           "architecture": "x64",
           "installerType": "msi",
           "url": "https://download.softros.com/nts/NTS-Client-Setup-x64.msi",
-          "sha256": "1156BCDAF9ED8BFC28294E9ACF3A4DFE03ECE649D9E5F4AC943831FAEB262052",
-          "productCode": "{C6EE47E4-3CDD-4E42-A188-42BB8EFB9AD1}",
+          "sha256": "1F98310A1602ACCA5AEA8CF405FB908A616A497E544FBC59C74B109DD4162C23",
+          "productCode": "{40C2B5C2-FB40-4627-A57B-97BE7BC6EE26}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -26316,15 +26566,15 @@
     },
     {
       "id": "Softros.NetworkTimeSystem.Server",
-      "version": "3.0.2",
+      "version": "3.1",
       "displayName": "Softros.NetworkTimeSystem.Server",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "msi",
           "url": "https://download.softros.com/nts/NTS-Server-Setup-x32.msi",
-          "sha256": "B143B67233A1CF001291423EBCB653184F2C05CE899C2B03FD421571D2C879EC",
-          "productCode": "{DAA2AD3D-CEA6-4DA5-8037-FB6A9379442C}",
+          "sha256": "67279E8301126D7F26F9B53FF7EA9099DD781E4C7F20697AACB2C208BCF9EF77",
+          "productCode": "{E780A4C6-B59E-4C3A-A790-C2232D9D8A0F}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -26333,8 +26583,8 @@
           "architecture": "x64",
           "installerType": "msi",
           "url": "https://download.softros.com/nts/NTS-Server-Setup-x64.msi",
-          "sha256": "A1428B9ECB94C5D32C5A67C68B37DABA2F20165ABB10DE2182F090CB0E4B9677",
-          "productCode": "{2ED1F432-3B49-4662-A846-5DC22D32A5DB}",
+          "sha256": "9BD029A7C67C0FFB2CA5288DF28A50D883A1608E4542D60E252487382B0414C3",
+          "productCode": "{9FFD80E1-D9B2-4737-9DA0-855F01FE1694}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -26477,16 +26727,33 @@
       ]
     },
     {
+      "id": "SosomLab.NexaDir",
+      "version": "0.30.3",
+      "displayName": "SosomLab.NexaDir",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/SosomLab/nexa-dir3/releases/download/v0.30.3/nexa-dir-0.30.3-windows-x64.msi",
+          "sha256": "707073276C07872EA619CFC073D0D85540CE6BE462FC742E3C3B257D9807D314",
+          "productCode": "{C4FC8D16-F204-4FB7-94DC-2C19F9E7253F}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
       "id": "SosomLab.NexaSQL",
-      "version": "0.14.1",
+      "version": "0.15.2",
       "displayName": "SosomLab.NexaSQL",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/SosomLab/nexa-sql/releases/download/v0.14.1/nexa-sql-0.14.1-windows-x64.msi",
-          "sha256": "0253A21F4B4F368A19E080F9A78A02D605BF091EF1639C996EDCA157D2FB63E5",
-          "productCode": "{41DA6530-32A9-462B-A230-3B320175E133}",
+          "url": "https://github.com/SosomLab/nexa-sql/releases/download/v0.15.2/nexa-sql-0.15.2-windows-x64.msi",
+          "sha256": "8D5622823D17D7AD61C854A6F1FD4042E07C32C06F1D04AC96795B302A06E6AD",
+          "productCode": "{0F5B718C-8076-4FEF-A7AD-14433B7B8CF9}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -26813,15 +27080,15 @@
     },
     {
       "id": "Stack-Cairn.LiveAgent",
-      "version": "2.0.46",
+      "version": "2.0.47",
       "displayName": "Stack-Cairn.LiveAgent",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/Stack-Cairn/LiveAgent/releases/download/v2.0.46/LiveAgent-v2.0.46-Windows-x64.msi",
-          "sha256": "9CC347A50ADAB2F7465B4B9D56B6D161FB828CB248800642B33BBA163F7BF559",
-          "productCode": "{0CF8A30D-18C9-4B79-9352-4B8DD8CD22F1}",
+          "url": "https://github.com/Stack-Cairn/LiveAgent/releases/download/v2.0.47/LiveAgent-v2.0.47-Windows-x64.msi",
+          "sha256": "B2C237F2C3634DCA0437E2A28F29A48AE442C5C00CB461185ACDF87EBD392A0B",
+          "productCode": "{66E91977-405D-4D03-9E46-9FE8ADBA214B}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -26901,15 +27168,15 @@
     },
     {
       "id": "Steerania.Oryx",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "displayName": "Steerania.Oryx",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/wmahfoudh/oryx/releases/download/v1.4.0/oryx-1.4.0-windows-x86_64.msi",
-          "sha256": "39AC032941CCCF47E3978AFFB48DF3FE118F5F22A773068DF57974F46BA36687",
-          "productCode": "{998B5701-8CCF-4E28-9AF3-91F1DB80CC6B}",
+          "url": "https://github.com/wmahfoudh/oryx/releases/download/v1.5.0/oryx-1.5.0-windows-x86_64.msi",
+          "sha256": "38ABD9A834518CEA1AA2FBF6221E7786194FA4E411CD261146BB7AA6C0C9BD3F",
+          "productCode": "{636F3B6B-F855-4A12-83CF-BE16B1859522}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -27376,6 +27643,23 @@
       ]
     },
     {
+      "id": "Swiftwave.SwiftwaveTweaks",
+      "version": "3.1.0",
+      "displayName": "Swiftwave.SwiftwaveTweaks",
+      "installers": [
+        {
+          "architecture": "x64",
+          "installerType": "msi",
+          "url": "https://github.com/Swiftwave/swiftwave-tweaks/releases/download/v3.1.0/SwiftwaveTweaks-3.1.0-x64.msi",
+          "sha256": "BB3983FFD0B5C73B5F4B8DE83EB777D17B28865F42D9E3E9250CEEC04FFF3FAF",
+          "productCode": "{AC679F4E-40F3-4692-AB8C-1DF360A5FA4F}",
+          "displayNamePattern": "^Swiftwave\\ Tweaks",
+          "publisherPattern": "^Swiftwave$",
+          "silentArgs": []
+        }
+      ]
+    },
+    {
       "id": "swim2sun.migu-music-dl",
       "version": "0.1.2",
       "displayName": "swim2sun.migu-music-dl",
@@ -27668,15 +27952,15 @@
     },
     {
       "id": "szdytom.Markview",
-      "version": "0.8.0",
+      "version": "0.8.1",
       "displayName": "szdytom.Markview",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/szdytom/markview/releases/download/v0.8.0/markview-x86_64-pc-windows-msvc.msi",
-          "sha256": "B9C56426B95DF4ED5E571F052C237F7760FE3556A68946A56562BB8920E99296",
-          "productCode": "{E3A75478-11A8-4D53-8288-DEEE694482E5}",
+          "url": "https://github.com/szdytom/markview/releases/download/v0.8.1/markview-x86_64-pc-windows-msvc.msi",
+          "sha256": "8D8EBCE8D4DF4AF4C10D2DF2DE58E53BA6129113903666B7DE84F5D37AEED6EA",
+          "productCode": "{62E46920-4F25-46EA-91CA-E6CAF0F50D40}",
           "displayNamePattern": "^markview",
           "publisherPattern": "^szdytom$",
           "silentArgs": []
@@ -27684,9 +27968,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/szdytom/markview/releases/download/v0.8.0/markview-aarch64-pc-windows-msvc.msi",
-          "sha256": "2337BF5B5ADFC1303455A986342D9291F23165AABC92F6DB13EA09C0CE43FA4E",
-          "productCode": "{F2A699DF-23B9-4732-AA62-2798DCA0D69B}",
+          "url": "https://github.com/szdytom/markview/releases/download/v0.8.1/markview-aarch64-pc-windows-msvc.msi",
+          "sha256": "8EC7F9D652C6EA67765DEE690A636A922E74D264BB2ACBAFF2A28AC6A2EE5354",
+          "productCode": "{98E029E4-1024-4779-97DB-511E15EA28D3}",
           "displayNamePattern": "^markview",
           "publisherPattern": "^szdytom$",
           "silentArgs": []
@@ -28118,33 +28402,6 @@
       ]
     },
     {
-      "id": "Terrastruct.D2",
-      "version": "0.12.0",
-      "displayName": "Terrastruct.D2",
-      "installers": [
-        {
-          "architecture": "x64",
-          "installerType": "wix",
-          "url": "https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-windows-amd64.msi",
-          "sha256": "94571E72DA653CA7080B8114206D5B75699C764681FC3DC6BA35F41AF878B91A",
-          "productCode": "{3F4E9C84-F0D2-49B4-8CB9-67136163A1BC}",
-          "displayNamePattern": "^D2",
-          "publisherPattern": "^D2$",
-          "silentArgs": []
-        },
-        {
-          "architecture": "x64",
-          "installerType": "wix",
-          "url": "https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-windows-amd64-user.msi",
-          "sha256": "2CA1135ECDC5B0D0D465700CA037B42E7543760B50E7BFA541CC6D96F129649D",
-          "productCode": "{874B524B-D027-49D2-9A66-418920262014}",
-          "displayNamePattern": "^D2\\ \\(current\\ user\\)",
-          "publisherPattern": "^D2$",
-          "silentArgs": []
-        }
-      ]
-    },
-    {
       "id": "TerryReese.MarcEdit",
       "version": "7.8.25",
       "displayName": "TerryReese.MarcEdit",
@@ -28329,15 +28586,15 @@
     },
     {
       "id": "TheDocumentFoundation.LibreOffice",
-      "version": "26.8.3.1",
+      "version": "26.8.4.1",
       "displayName": "TheDocumentFoundation.LibreOffice",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "msi",
-          "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86/LibreOffice_26.8.3_Win_x86.msi",
-          "sha256": "8E8EE9B6BE9F7314F67254A83B4313648F9785EB89B42A5118FBCBFEA61887A0",
-          "productCode": "{7339D9EA-7320-4FE2-B415-FAB963F6D8F9}",
+          "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/x86/LibreOffice_26.8.4_Win_x86.msi",
+          "sha256": "D1A146EF4D07286FA6B59F3844577BAE98049A2757FDA64943C4D5331A632E04",
+          "productCode": "{CCF1539B-DD88-4A6F-8C5D-B34B940D6301}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -28345,9 +28602,9 @@
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi",
-          "sha256": "0E6918C273EABBDBBD800EE0DACBBF130A14C13C2E4CEC861B06DD59E015BF94",
-          "productCode": "{2E138BFE-5DFE-4CCB-B34D-56308CCE5097}",
+          "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/x86_64/LibreOffice_26.8.4_Win_x86-64.msi",
+          "sha256": "EE44CBDB322E78EB730CCC4F6A3363443F71918B8AC7970DD3297A44DA4588DB",
+          "productCode": "{7B904AE8-D9DD-40F2-8FC6-B4CEBE8A8F7B}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -28355,9 +28612,9 @@
         {
           "architecture": "arm64",
           "installerType": "msi",
-          "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/aarch64/LibreOffice_26.8.3_Win_aarch64.msi",
-          "sha256": "8EE2EF81CA4103D3EEB06CA9F4EF0B5CBB83357D21D14A449F767BFB29183158",
-          "productCode": "{3DD769BD-73EA-494A-8503-BA1551E52CD1}",
+          "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/aarch64/LibreOffice_26.8.4_Win_aarch64.msi",
+          "sha256": "87DEF4BD1DD8AD78CD7DB9E0E16E0EE0E0035232AFBCA424668279A959C1E1D0",
+          "productCode": "{35F8BB42-9252-4415-B88D-D0A64145B4FF}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -30390,15 +30647,15 @@
     },
     {
       "id": "TheDocumentFoundation.LibreOffice.SDK",
-      "version": "26.8.3.1",
+      "version": "26.8.4.1",
       "displayName": "TheDocumentFoundation.LibreOffice.SDK",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "msi",
-          "url": "https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.3.1/win/x86/LibreOffice_26.8.3.1_Win_x86_sdk.msi",
-          "sha256": "024BADB07F5F18B4F1C66B465326882BDA9464125CA09F4EEA61F47FEF77016F",
-          "productCode": "{AE8F87ED-70CF-440B-BF61-0787523E8BDC}",
+          "url": "https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.4.1/win/x86/LibreOffice_26.8.4.1_Win_x86_sdk.msi",
+          "sha256": "14F0F989D72D765E17CF093CFDCB7702AF1872F57DDA14285FB200CC2F03DE3D",
+          "productCode": "{8F6A4A09-3DCD-4E17-9EBF-08F78F91ABFA}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -30406,9 +30663,9 @@
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.3.1/win/x86_64/LibreOffice_26.8.3.1_Win_x86-64_sdk.msi",
-          "sha256": "5084C42BC46B8D5B8ABBAFE0A82BAEA9A29DE6888FA9F254DC297E57F199D5A6",
-          "productCode": "{015F8D88-0FEB-406C-8D00-66687CCE9FF8}",
+          "url": "https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.4.1/win/x86_64/LibreOffice_26.8.4.1_Win_x86-64_sdk.msi",
+          "sha256": "405B4553DEBE1C6B7A0C8E23D7A6E054F4375937BBA0ED7517BD1D6748A7DB30",
+          "productCode": "{5A3A008F-3819-4866-A4C3-E308B0614EE8}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -30416,26 +30673,9 @@
         {
           "architecture": "arm64",
           "installerType": "msi",
-          "url": "https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.3.1/win/aarch64/LibreOffice_26.8.3.1_Win_aarch64_sdk.msi",
-          "sha256": "4C8A4B7C3F8DD1D124FFE203C003BE9D1CBFF551D1A53976D7A7C67A71D119A3",
-          "productCode": "{D5A0D8AB-0FE5-4D3D-872D-2D147F9A1603}",
-          "displayNamePattern": "",
-          "publisherPattern": "",
-          "silentArgs": []
-        }
-      ]
-    },
-    {
-      "id": "ThioJoe.BackgroundAppNotifier",
-      "version": "1.1.2",
-      "displayName": "ThioJoe.BackgroundAppNotifier",
-      "installers": [
-        {
-          "architecture": "x64",
-          "installerType": "msi",
-          "url": "https://github.com/ThioJoe/Thio-Background-App-Notifier/releases/download/v1.1.2/Thio-Background-App-Notifier_Installer_1.1.2.msi",
-          "sha256": "5A275E160B953735D2611F6721A55940C131D7E9B7E75B08E15F4FCF72CFFD16",
-          "productCode": "{CB12E704-5F7B-43C3-9EA7-C9AFC7AD2F28}",
+          "url": "https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.4.1/win/aarch64/LibreOffice_26.8.4.1_Win_aarch64_sdk.msi",
+          "sha256": "7105B01EF88250D841B5A8303AD11A176B97B5EABB4A9154BA425A525660492C",
+          "productCode": "{31906FF3-C6B6-410C-AF69-A398D3D24846}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -30471,15 +30711,15 @@
     },
     {
       "id": "THUnet.THUnet",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "displayName": "THUnet.THUnet",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://github.com/yjmthu/thunet/releases/download/v0.1.5/thunet-0.1.5-x64.msi",
-          "sha256": "C6972914ED0169A63D8E293BA8027806557586269C54E6441C4B25501C1334C9",
-          "productCode": "{53B21205-680C-4B77-8BBF-DDF04C16A5CC}",
+          "url": "https://github.com/yjmthu/thunet/releases/download/v0.1.6/thunet-0.1.6-x64.msi",
+          "sha256": "5C4E3A4428FA3FE96C276506655D02E221AD03FB048DCC4A2AE5E13A6A018CE2",
+          "productCode": "{37565D0F-C49B-49B6-A989-D983141D8AD7}",
           "displayNamePattern": "^THUnet",
           "publisherPattern": "^THUnet\\ contributors$",
           "silentArgs": []
@@ -30532,15 +30772,15 @@
     },
     {
       "id": "Tier1Settings.Tier1Suite",
-      "version": "1.7.0",
+      "version": "1.8.2",
       "displayName": "Tier1Settings.Tier1Suite",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://downloads.tier1settings.com/tier1suite/downloads/Tier1Suite-1.7.0-x64.msi",
-          "sha256": "9741378D513EB543899FEBA47BD18FFAD444F57C140BB6AA878D259C0DE02E36",
-          "productCode": "{47B2C4FA-CA3A-4F4F-A2CC-9332AD7798A9}",
+          "url": "https://downloads.tier1settings.com/tier1suite/downloads/Tier1Suite-1.8.2-x64.msi",
+          "sha256": "45FBDE74ED2246CC9CBE236FDBD41C0601796D026B3CCFE74B832709EF81376B",
+          "productCode": "{73820248-5E5A-4C82-8EAC-CEE2A31A39F8}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -30627,15 +30867,15 @@
     },
     {
       "id": "Tomclanc.GestureSignV2",
-      "version": "18.4.23",
+      "version": "18.4.29",
       "displayName": "Tomclanc.GestureSignV2",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/Tomclanc/GestureSignv2/releases/download/v18.4.23/GestureSign-V2-18.4.23-x64.msi",
-          "sha256": "41A0844E918B171472CD3699FF67885FE632A13423EF0E7DCB8F72760FA9258F",
-          "productCode": "{5DBE9EC0-F278-4D69-ABCF-9D34DE3AFC50}",
+          "url": "https://github.com/Tomclanc/GestureSignv2/releases/download/v18.4.29/GestureSign-V2-18.4.29-x64.msi",
+          "sha256": "2CCC9C3C49ACD56FF0A6622145CE7DB8BF13FD0B340C0A7665AA64FCA29609E9",
+          "productCode": "{51BDCC47-29D4-422E-84BE-702E6135F9A8}",
           "displayNamePattern": "^GestureSign\\ V2",
           "publisherPattern": "^TransposonY\\ /\\ WinUI\\ rebuild$",
           "silentArgs": []
@@ -30643,9 +30883,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/Tomclanc/GestureSignv2/releases/download/v18.4.23/GestureSign-V2-18.4.23-arm64.msi",
-          "sha256": "142652CEE102181523C06A739FEADF83BBDE1ECD8DEFB515DD5E63E29F8F9719",
-          "productCode": "{70C7BFF8-4F43-443B-B9F3-27A4FA9E4F33}",
+          "url": "https://github.com/Tomclanc/GestureSignv2/releases/download/v18.4.29/GestureSign-V2-18.4.29-arm64.msi",
+          "sha256": "8A1ED1F6AAC09DF470A4B43AF2772B9B961FEE6BDD648190A6D124C5B782B20F",
+          "productCode": "{8EB32E40-E165-43A1-BA87-7A6072791185}",
           "displayNamePattern": "^GestureSign\\ V2",
           "publisherPattern": "^TransposonY\\ /\\ WinUI\\ rebuild$",
           "silentArgs": []
@@ -31164,15 +31404,25 @@
     },
     {
       "id": "TRGamer-tech.FluentTaskScheduler",
-      "version": "1.9.0",
+      "version": "2.0.0",
       "displayName": "TRGamer-tech.FluentTaskScheduler",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/TRGamer-tech/FluentTaskScheduler/releases/download/V1.9.0/Setup-x64.msi",
-          "sha256": "AFAD2A1E61E4B3F87C1EE2B7ED4E55CFAC9B13DBC5AF7CA99745DA4977539362",
-          "productCode": "{D6032D5F-4CFA-433C-90A0-822C539F39D4}",
+          "url": "https://github.com/TRGamer-tech/FluentTaskScheduler/releases/download/V2.0.0/Setup-x64.msi",
+          "sha256": "6A09BF9FFE020475075255D4126627B974056FD4AAEBF0604F9438A759E2245D",
+          "productCode": "{8871CE64-6D86-4387-9C43-C406F2DA4428}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        },
+        {
+          "architecture": "x64",
+          "installerType": "wix",
+          "url": "https://github.com/TRGamer-tech/FluentTaskScheduler/releases/download/V2.0.0/Setup-x64.msi",
+          "sha256": "6A09BF9FFE020475075255D4126627B974056FD4AAEBF0604F9438A759E2245D",
+          "productCode": "{8871CE64-6D86-4387-9C43-C406F2DA4428}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -31180,9 +31430,19 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/TRGamer-tech/FluentTaskScheduler/releases/download/V1.9.0/Setup-arm64.msi",
-          "sha256": "8CDF80B8DAD1D75F5D107CEFB5A3626DBC3FB627911C978641AF51771D2A54D1",
-          "productCode": "{4D44B950-958A-4E74-AC8F-8D19ECEDE472}",
+          "url": "https://github.com/TRGamer-tech/FluentTaskScheduler/releases/download/V2.0.0/Setup-arm64.msi",
+          "sha256": "B2C13313E78E055C330F8C92227A8EC0CD34D7F6859A4D9C93D977FF30A2E770",
+          "productCode": "{6FD38A6F-A694-44AE-A3FF-AAAF850A2BE1}",
+          "displayNamePattern": "",
+          "publisherPattern": "",
+          "silentArgs": []
+        },
+        {
+          "architecture": "arm64",
+          "installerType": "wix",
+          "url": "https://github.com/TRGamer-tech/FluentTaskScheduler/releases/download/V2.0.0/Setup-arm64.msi",
+          "sha256": "B2C13313E78E055C330F8C92227A8EC0CD34D7F6859A4D9C93D977FF30A2E770",
+          "productCode": "{6FD38A6F-A694-44AE-A3FF-AAAF850A2BE1}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -31646,33 +31906,26 @@
     },
     {
       "id": "uxmal.reko",
-      "version": "0.12.1.0",
+      "version": "0.12.5.0",
       "displayName": "uxmal.reko",
       "installers": [
         {
-          "architecture": "x64",
+          "architecture": "x86",
           "installerType": "wix",
-          "url": "https://github.com/uxmal/reko/releases/download/version-0.12.1/Reko-0.12.1-x64-88ed3bb79c.msi",
-          "sha256": "05CBF48ACFCC9226E4E0F618D4F7E79921BAE9CA37B8E5EA08ED5E750A507F76",
-          "productCode": "{7F519A48-9F7E-4427-9EDF-527BE186643C}",
-          "displayNamePattern": "^Reko\\ decompiler\\ for\\ x86-64",
+          "url": "https://github.com/uxmal/reko/releases/download/version-0.12.5/Reko-0.12.5-x86-418d3538ee.msi",
+          "sha256": "0820ABE830ED72FF34788F01B818CA228E2477EA69DB065D9A6BACB6F3BFF7A0",
+          "productCode": "{7F7D2BCD-17CB-4B9F-9FB7-EAAD54E782D0}",
+          "displayNamePattern": "^Reko\\ decompiler\\ for\\ x86",
           "publisherPattern": "",
           "silentArgs": []
-        }
-      ]
-    },
-    {
-      "id": "Velocidex.Velociraptor",
-      "version": "0.65.3",
-      "displayName": "Velocidex.Velociraptor",
-      "installers": [
+        },
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/Velocidex/velociraptor/releases/download/v0.6.5-0/velociraptor-v0.6.5-windows-amd64.msi",
-          "sha256": "C352EFB9238B934939516909AB4436DF9BBBED08BB373E901C03D8B74C6FE29E",
-          "productCode": "{33620DCF-971A-4A0A-A217-D4178F006A2D}",
-          "displayNamePattern": "",
+          "url": "https://github.com/uxmal/reko/releases/download/version-0.12.5/Reko-0.12.5-x64-418d3538ee.msi",
+          "sha256": "8931BCF847510F57B0DE16BDBDCF78AF358F90D84D8C0ACCE80FC90EAADB8752",
+          "productCode": "{130A0CD4-B4CC-44BC-A226-53790827124A}",
+          "displayNamePattern": "^Reko\\ decompiler\\ for\\ x86-64",
           "publisherPattern": "",
           "silentArgs": []
         }
@@ -31708,23 +31961,6 @@
           "productCode": "{5D33608C-E3F3-43A2-8FF5-5B2B209E0E7E}",
           "displayNamePattern": "",
           "publisherPattern": "",
-          "silentArgs": []
-        }
-      ]
-    },
-    {
-      "id": "Vestris.Excalc",
-      "version": "0.3.0",
-      "displayName": "Vestris.Excalc",
-      "installers": [
-        {
-          "architecture": "x64",
-          "installerType": "wix",
-          "url": "https://github.com/dblock/excalc-rs/releases/download/v0.3.0/excalc-0.3.0-x86_64.msi",
-          "sha256": "61D8E7538EADA6D1A4FA1B65C23F27EABD4588471D0EAD6A9FBB9A5BD79B47DD",
-          "productCode": "{8C782CBD-6964-46D5-A60E-5C17E5CCC4F7}",
-          "displayNamePattern": "^excalc",
-          "publisherPattern": "^Daniel\\ Doubrovkine\\ and\\ contributors$",
           "silentArgs": []
         }
       ]
@@ -31774,9 +32010,9 @@
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://artifacts.videolan.org/vlc/nightly-win64-llvm/20261217-0434/vlc-4.0.0-dev-win64-7eda1c15.msi",
-          "sha256": "71372CDBA373CFBB4A5FF8E1B196CC8E760543562E0EE06F182FDA4E820D07D5",
-          "productCode": "{CA621885-43EA-46B3-9CCC-4690DAED8D01}",
+          "url": "https://artifacts.videolan.org/vlc/nightly-win64-llvm/20261222-0446/vlc-4.0.0-dev-win64-c71895ce.msi",
+          "sha256": "62DAA18785EF0C120DA436F3C1CA24C1FD3979AEBC2E5FD6CF23FAE2A179D06C",
+          "productCode": "{3AA35E02-30AE-4552-BCF6-682EC99EC839}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -31784,9 +32020,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://artifacts.videolan.org/vlc/nightly-win64-arm-llvm/20261217-0444/vlc-4.0.0-dev-winarm64-7eda1c15.msi",
-          "sha256": "5F924896000AB7B8EFCD1B3E87915E379FC75D1CE53FAA4190E11639CB0E9AD8",
-          "productCode": "{95327BE9-B703-4D83-B411-0A9FAF27C7F5}",
+          "url": "https://artifacts.videolan.org/vlc/nightly-win64-arm-llvm/20261222-0431/vlc-4.0.0-dev-winarm64-c71895ce.msi",
+          "sha256": "CBB6716AE6555A90F01AE980EC4B7A2B7F7B27CFA3A5BF79BDCFF22D7978DECF",
+          "productCode": "{C66E7A60-8C6C-4AF0-84CA-F2C3EB13A293}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -32110,15 +32346,15 @@
     },
     {
       "id": "WatariLabs.MomentBackup",
-      "version": "2.0.1",
+      "version": "3.2.6",
       "displayName": "WatariLabs.MomentBackup",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://releases.momentbackup.com/v2.0.1/MomentBackup_2.0.1_x64_en-US.msi",
-          "sha256": "3E335C35D6852283CDC13AE125A52AEE5255FC73143FB9315FD4F39BE0999E8F",
-          "productCode": "{E70F3661-F583-4498-9D3A-F9507F4B1BE7}",
+          "url": "https://releases.momentbackup.com/v3.2.6/MomentBackup_3.2.6_x64_en-US.msi",
+          "sha256": "677BACB823BF618F69C9D7BF34B382F81B2EE28AD17C9BB03D2B1940B74896E1",
+          "productCode": "{16C07FB4-5A00-4394-B38B-5F26CAD44ECF}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -32126,9 +32362,9 @@
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://releases.momentbackup.com/v2.0.1/MomentBackup_2.0.1_arm64_en-US.msi",
-          "sha256": "4D20B2A64A27E4686F4F4C67400CE93AC29579CD1120EEB72DCD72F5120F04DB",
-          "productCode": "{222B57DF-E352-426B-9C8D-AC446881DB8E}",
+          "url": "https://releases.momentbackup.com/v3.2.6/MomentBackup_3.2.6_arm64_en-US.msi",
+          "sha256": "AE1DFB4BC21653CC3451A0B5AE4819CC163E1CE89062359BB465413247F740B7",
+          "productCode": "{18AD9105-3AED-4FB2-9C29-40F337BD9AFD}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -32528,33 +32764,6 @@
       ]
     },
     {
-      "id": "Wind.WindFinancialTerminal",
-      "version": "26.7.0",
-      "displayName": "Wind.WindFinancialTerminal",
-      "installers": [
-        {
-          "architecture": "x86",
-          "installerType": "wix",
-          "url": "https://d-cdn.wind.com.cn/windnet/WFT_Setup_ENU.msi",
-          "sha256": "EA3C6549CCD3F43369929DA2D599278159D35C8C7D246A0890953479276050AF",
-          "productCode": "{27A10340-0354-4726-A939-877076208B95}",
-          "displayNamePattern": "",
-          "publisherPattern": "",
-          "silentArgs": []
-        },
-        {
-          "architecture": "x86",
-          "installerType": "wix",
-          "url": "https://d-cdn.wind.com.cn/windnet/WFT_Setup_CHS.msi",
-          "sha256": "3C7F3AFFF82661019E83135EF4E55956EAD865CD5B2793D9126E96D34BFC0F9B",
-          "productCode": "{949D0448-A519-473E-AEBC-3D896D36B3B0}",
-          "displayNamePattern": "",
-          "publisherPattern": "",
-          "silentArgs": []
-        }
-      ]
-    },
-    {
       "id": "WinDirStat.WinDirStat",
       "version": "2.9.3",
       "displayName": "WinDirStat.WinDirStat",
@@ -32593,36 +32802,36 @@
     },
     {
       "id": "WinDirStat.WinDirStat.Beta",
-      "version": "2.10.5.2026-12-19",
+      "version": "2.10.7.2026-12-22",
       "displayName": "WinDirStat.WinDirStat.Beta",
       "installers": [
         {
           "architecture": "x86",
           "installerType": "wix",
-          "url": "https://github.com/windirstat/windirstat/releases/download/beta/v2.10.5/2026-12-19/WinDirStat-x86.msi",
-          "sha256": "753B1972C6A9615DB30611D9185B0373277D5A37901A27AF08B15BDF59B824A0",
-          "productCode": "{AF7F35A5-E9AF-468F-85C5-7C5328B56E7C}",
-          "displayNamePattern": "^WinDirStat\\ 2\\.10\\.5\\.2516",
+          "url": "https://github.com/windirstat/windirstat/releases/download/beta/v2.10.7/2026-12-22/WinDirStat-x86.msi",
+          "sha256": "CBC33B633BDAE6379BFF30EBAD05DE96502FCA7B561C8518E171CA60E37710D6",
+          "productCode": "{28179AA1-D1C1-4D7B-AF21-C9BE620E08B9}",
+          "displayNamePattern": "^WinDirStat\\ 2\\.10\\.7\\.2567",
           "publisherPattern": "^WinDirStat\\ Team$",
           "silentArgs": []
         },
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/windirstat/windirstat/releases/download/beta/v2.10.5/2026-12-19/WinDirStat-x64.msi",
-          "sha256": "05E278436F8A8E7E33F8F6C2782328BA06E515222B199AFA68915FDABE9B95B3",
-          "productCode": "{ABDE359B-3BCE-4BDF-B81E-5EE77577AFEC}",
-          "displayNamePattern": "^WinDirStat\\ 2\\.10\\.5\\.2516",
+          "url": "https://github.com/windirstat/windirstat/releases/download/beta/v2.10.7/2026-12-22/WinDirStat-x64.msi",
+          "sha256": "290211DCF0FD5B71BCB9593DB9BE8D683EF69C954931C84A59A1C439FF81D735",
+          "productCode": "{466D6775-EE97-468F-A01E-0AB3DF10C4BE}",
+          "displayNamePattern": "^WinDirStat\\ 2\\.10\\.7\\.2567",
           "publisherPattern": "^WinDirStat\\ Team$",
           "silentArgs": []
         },
         {
           "architecture": "arm64",
           "installerType": "wix",
-          "url": "https://github.com/windirstat/windirstat/releases/download/beta/v2.10.5/2026-12-19/WinDirStat-arm64.msi",
-          "sha256": "3D5B7BC8401153AE354B344265E806BCE78F0CFD909E6D2C11C5E677A9F3E3F9",
-          "productCode": "{E8EFBA19-7A0C-40A0-9FA6-D1D02D80F2A0}",
-          "displayNamePattern": "^WinDirStat\\ 2\\.10\\.5\\.2516",
+          "url": "https://github.com/windirstat/windirstat/releases/download/beta/v2.10.7/2026-12-22/WinDirStat-arm64.msi",
+          "sha256": "183ED04EB9B0D5A00BFD8818540ED460C0F555389387DAB4D9AEEAA46C774834",
+          "productCode": "{461FF36B-5104-4143-A38C-671F204F8F4C}",
+          "displayNamePattern": "^WinDirStat\\ 2\\.10\\.7\\.2567",
           "publisherPattern": "^WinDirStat\\ Team$",
           "silentArgs": []
         }
@@ -32813,15 +33022,15 @@
     },
     {
       "id": "WithCapsule.Capsule",
-      "version": "0.5.2",
+      "version": "0.6.0",
       "displayName": "WithCapsule.Capsule",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://downloads.withcapsule.app/v0.5.2/Capsule_0.5.2_x64_en-US.msi",
-          "sha256": "80C7EE37E36FD15C763E2DDC355E8E184A13210562FC3C27DBB348827278638C",
-          "productCode": "{A8469EB6-720F-45E0-B7E1-BBFD52B9A8E6}",
+          "url": "https://downloads.withcapsule.app/v0.6.0/Capsule_0.6.0_x64_en-US.msi",
+          "sha256": "39B207275E2F6CBA013CF6B94AA19641983832CBE0108BF7CF089E8C28F0DB95",
+          "productCode": "{F608DF94-6B88-4CA7-AA88-C9C12ACE2D1A}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -32830,15 +33039,15 @@
     },
     {
       "id": "WJZ_P.BiliMaku",
-      "version": "1.0.4",
+      "version": "1.0.6",
       "displayName": "WJZ_P.BiliMaku",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/WJZ-P/BiliMaku/releases/download/v1.0.4/BiliMaku-v1.0.4-windows-x64.msi",
-          "sha256": "BD7F5E568E4FDB3D8798E45E463175D7CEB6E0CDAD412028943C34D66771B23B",
-          "productCode": "{5AA3C0D9-29AF-4912-ACBC-F4A5E730EA28}",
+          "url": "https://github.com/WJZ-P/BiliMaku/releases/download/v1.0.6/BiliMaku-v1.0.6-windows-x64.msi",
+          "sha256": "488EDFF5BE582EC0C4DAB8DF6B933461ED863FEDE868490482ADD04D5763B2EA",
+          "productCode": "{0ABEBBC7-77BA-441A-AF97-2787F6C7D6DB}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -32942,15 +33151,15 @@
     },
     {
       "id": "xingkongliang.SkillsManager",
-      "version": "1.46.0",
+      "version": "1.47.0",
       "displayName": "xingkongliang.SkillsManager",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/xingkongliang/skills-manager/releases/download/v1.46.0/skills-manager_1.46.0_x64_en-US.msi",
-          "sha256": "6081B4FB75690B619785ECF1214F55DC33045A8A511A9233A738366246F4141A",
-          "productCode": "{D89D233B-8D4E-4C18-8493-12E54199F550}",
+          "url": "https://github.com/xingkongliang/skills-manager/releases/download/v1.47.0/skills-manager_1.47.0_x64_en-US.msi",
+          "sha256": "ED9E63EE76835CA2B4DD738407AA82E7C91F6C40A292B697278FB15E0B843023",
+          "productCode": "{E68A4DB6-02CC-48DA-8E40-665B91CAF285}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -33290,15 +33499,15 @@
     },
     {
       "id": "Zoom.Zoom",
-      "version": "7.2.51704",
+      "version": "7.3.55624",
       "displayName": "Zoom.Zoom",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://zoom.us/client/7.2.5.51704/ZoomInstallerFull.msi?archType=x64",
-          "sha256": "8E81E0D7DC401880C4CDFD14DB8BED51308608B7AA67FA1E2CA31CCAA71CAD93",
-          "productCode": "{BFA42BDB-0E66-4161-8D09-B48D2C9FC90F}",
+          "url": "https://zoom.us/client/7.3.0.55624/ZoomInstallerFull.msi?archType=x64",
+          "sha256": "04B389E4F8BFF57D3894878D12D380F41CDB31021E1C57E29403F2D0C5D2093B",
+          "productCode": "{FBFA7D1E-0384-45C0-BE31-1A23D56A4573}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -33306,9 +33515,9 @@
         {
           "architecture": "arm64",
           "installerType": "msi",
-          "url": "https://zoom.us/client/7.2.5.51704/ZoomInstallerFull.msi?archType=winarm64",
-          "sha256": "7B35359606578D50F2A71E6B061BD1202DD481D2B6D0380BE9AD72DCB32329C0",
-          "productCode": "{00E474D3-3753-46AA-AC37-D2FC72A27048}",
+          "url": "https://zoom.us/client/7.3.0.55624/ZoomInstallerFull.msi?archType=winarm64",
+          "sha256": "CF4353C0528BE7F3C7C98FA9F85C8F52175AFE5B8AFA0C33812A730EB84BBA32",
+          "productCode": "{BF51B9BC-07CA-426C-B168-52C0365EBEFF}",
           "displayNamePattern": "",
           "publisherPattern": "",
           "silentArgs": []
@@ -33317,15 +33526,15 @@
     },
     {
       "id": "Zoom.ZoomRooms",
-      "version": "7.2.7",
+      "version": "7.3.0",
       "displayName": "Zoom.ZoomRooms",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "msi",
-          "url": "https://cdn.zoom.us/prod/7.2.7.8877/x64/zoomrooms-7.2.7.8877-x64.msi",
-          "sha256": "D0EE8029D4F25A62BA310D8231E4CDC157FDF10FCF1022A2C328910E0E90DE68",
-          "productCode": "{99D63883-E336-43C8-9C56-493D67C73C75}",
+          "url": "https://cdn.zoom.us/prod/7.3.0.8998/x64/zoomrooms-7.3.0.8998-x64.msi",
+          "sha256": "4AE74849717E6D5FF426BD37D4993927FF981E5B26A11F918A3F10E9E8FFC8C2",
+          "productCode": "{364F0524-2934-4CC0-AAE6-C7A9C5110EFC}",
           "displayNamePattern": "^Zoom\\ Rooms\\ Installer",
           "publisherPattern": "^Zoom\\ Communications,\\ Inc\\.$",
           "silentArgs": []
@@ -33395,15 +33604,15 @@
     },
     {
       "id": "ZUBOLAND.UNICREW",
-      "version": "0.6.3",
+      "version": "0.12.4",
       "displayName": "ZUBOLAND.UNICREW",
       "installers": [
         {
           "architecture": "x64",
           "installerType": "wix",
-          "url": "https://github.com/takayukiyukii-commits/unicrew/releases/download/v0.6.3/UNICREW_0.6.3_x64_ja-JP.msi",
-          "sha256": "F650AFBCC12B5883F74B326833CAD2F9FA502B0ADE26F202653B6D06530CEE22",
-          "productCode": "{F5F3F135-9FD1-4F89-823C-4ECC9C13C100}",
+          "url": "https://github.com/takayukiyukii-commits/unicrew/releases/download/v0.12.4/UNICREW_0.12.4_x64_ja-JP.msi",
+          "sha256": "DEBED785D11B8457F502D68A0344AEEFC0C11F2144C59629193EBBF088A0F249",
+          "productCode": "{A196AB59-1919-4D64-B25C-B9AE61BECCE4}",
           "displayNamePattern": "",
           "publisherPattern": "^ZUBOLAND株式会社$",
           "silentArgs": []
